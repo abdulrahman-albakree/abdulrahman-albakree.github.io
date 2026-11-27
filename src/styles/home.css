@@ -112,6 +112,8 @@
 .photo-box { aspect-ratio: 1 / 1; border-radius: 36px; border: 5px solid var(--ink); box-shadow: 12px 12px 0 var(--purple); background: linear-gradient(160deg, #D9D4CB, #8F8A82); }
 .char-box { background: var(--card) radial-gradient(rgba(21,19,18,.1) 1.6px, transparent 1.6px) 0 0 / 22px 22px; display: flex; align-items: center; justify-content: center; overflow: hidden; }
 .char-box img { width: 76%; height: auto; }
+.shot-box { background: #F4F0E6; overflow: hidden; }
+.shot-box img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .photo-note { position: absolute; top: -66px; left: -30px; display: flex; flex-direction: column; align-items: flex-start; --tilt: -8deg; z-index: 2; }
 .photo-note .h { font-size: 42px; }
 .about-txt { display: flex; flex-direction: column; gap: 22px; }
