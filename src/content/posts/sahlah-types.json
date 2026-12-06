@@ -1,0 +1,40 @@
+{
+  "published": true,
+  "slug": "sahlah-types",
+  "order": 1,
+  "kind": "motion",
+  "title": "أي مشترك أنت؟",
+  "client": "سهلة",
+  "ratio": 0.8,
+  "about": "كاروسيل متحرك من ٧ شرائح: شخصيات المشتركين بتعابير إيموجي وحركة خفيفة لكل شريحة.",
+  "slides": [
+    {
+      "src": "/media/posts/sahlah-types/01.mp4",
+      "poster": "/media/posts/sahlah-types/01.jpg"
+    },
+    {
+      "src": "/media/posts/sahlah-types/02.mp4",
+      "poster": "/media/posts/sahlah-types/02.jpg"
+    },
+    {
+      "src": "/media/posts/sahlah-types/03.mp4",
+      "poster": "/media/posts/sahlah-types/03.jpg"
+    },
+    {
+      "src": "/media/posts/sahlah-types/04.mp4",
+      "poster": "/media/posts/sahlah-types/04.jpg"
+    },
+    {
+      "src": "/media/posts/sahlah-types/05.mp4",
+      "poster": "/media/posts/sahlah-types/05.jpg"
+    },
+    {
+      "src": "/media/posts/sahlah-types/06.mp4",
+      "poster": "/media/posts/sahlah-types/06.jpg"
+    },
+    {
+      "src": "/media/posts/sahlah-types/07.mp4",
+      "poster": "/media/posts/sahlah-types/07.jpg"
+    }
+  ]
+}

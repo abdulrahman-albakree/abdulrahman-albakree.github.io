@@ -1,0 +1,36 @@
+{
+  "published": true,
+  "slug": "thunder-sep",
+  "order": 2,
+  "kind": "motion",
+  "title": "إعلان يعيش معك سنين",
+  "client": "ثندر",
+  "ratio": 0.8,
+  "about": "كاروسيل متحرك من ٦ شرائح لمدونة ثندر الصوتية: رسائل تسويقية بعناصر ثلاثية الأبعاد وحركة هادئة.",
+  "slides": [
+    {
+      "src": "/media/posts/thunder-sep/01.mp4",
+      "poster": "/media/posts/thunder-sep/01.jpg"
+    },
+    {
+      "src": "/media/posts/thunder-sep/02.mp4",
+      "poster": "/media/posts/thunder-sep/02.jpg"
+    },
+    {
+      "src": "/media/posts/thunder-sep/03.mp4",
+      "poster": "/media/posts/thunder-sep/03.jpg"
+    },
+    {
+      "src": "/media/posts/thunder-sep/04.mp4",
+      "poster": "/media/posts/thunder-sep/04.jpg"
+    },
+    {
+      "src": "/media/posts/thunder-sep/05.mp4",
+      "poster": "/media/posts/thunder-sep/05.jpg"
+    },
+    {
+      "src": "/media/posts/thunder-sep/06.mp4",
+      "poster": "/media/posts/thunder-sep/06.jpg"
+    }
+  ]
+}

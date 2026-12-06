@@ -1,0 +1,67 @@
+{
+  "published": true,
+  "order": 5,
+  "slug": "hadhramout-university",
+  "title": "هوية جامعة حضرموت",
+  "titleEn": "Hadhramout University Identity",
+  "type": "هوية متحركة",
+  "tag": "هوية متحركة",
+  "client": "جامعة حضرموت",
+  "clientFull": "جامعة حضرموت",
+  "year": "٢٠٢٦",
+  "duration": "٥٥ ثانية",
+  "tools": "After Effects",
+  "orientation": "h",
+  "orientationLabel": "أفقي ١٦:٩",
+  "ratio": 1.7778,
+  "vimeo": "",
+  "video": "/media/hu/full.mp4",
+  "behance": "",
+  "about": "عرض متحرك لهوية جامعة حضرموت: بناء الشعار من خطوطه، ثم الألوان والبطاقات واللافتات وتطبيقات الهوية، وختام بالشعار.",
+  "aboutEn": "A motion presentation of the Hadhramout University identity: the mark built from its lines, then colours, cards, signage and applications.",
+  "filters": [
+    "logos",
+    "ads"
+  ],
+  "skills": [
+    "Brand Identity",
+    "Logo Animation",
+    "Motion Graphics"
+  ],
+  "ticker": [
+    "هوية",
+    "شعار",
+    "ألوان",
+    "تطبيقات",
+    "جامعة حضرموت"
+  ],
+  "color": "#3A2CC8",
+  "ink": "#F4F0E6",
+  "thumb": "/media/thumbs/hu.jpg",
+  "clip": "/media/hu/mark.mp4",
+  "clipPoster": "/media/hu/posters/mark.jpg",
+  "slides": [],
+  "gallery": [
+    {
+      "video": "/media/hu/mark.mp4",
+      "poster": "/media/hu/posters/mark.jpg"
+    },
+    {
+      "video": "/media/hu/colors.mp4",
+      "poster": "/media/hu/posters/colors.jpg"
+    },
+    {
+      "video": "/media/hu/cards.mp4",
+      "poster": "/media/hu/posters/cards.jpg"
+    },
+    {
+      "video": "/media/hu/signage.mp4",
+      "poster": "/media/hu/posters/signage.jpg"
+    },
+    {
+      "video": "/media/hu/logo.mp4",
+      "poster": "/media/hu/posters/logo.jpg"
+    }
+  ],
+  "frames": []
+}

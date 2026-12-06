@@ -11,14 +11,14 @@ const arrow = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" strok
   {home ? (
     <>
       <nav class="nav d7" aria-label="القائمة الرئيسية">
-        <a href="#top" aria-current="true">الرئيسية</a>
         <a href="#work">الأعمال</a>
-        <a href="#services">الخدمات</a>
+        <a href="#carousels">الكاروسيل</a>
+        <a href="#posts">المنشورات</a>
         <a href="#about">عني</a>
       </nav>
-      <a class="btn btn--sm btn--orange d7 float" href="#contact">ابدأ مشروعك <Fragment set:html={arrow} /></a>
+      <a class="btn btn--sm btn--orange d7" href="#contact">ابدأ مشروعك <Fragment set:html={arrow} /></a>
     </>
   ) : (
-    <a class="btn btn--sm d7 float" href="/#work">كل الأعمال <Fragment set:html={arrow} /></a>
+    <a class="btn btn--sm d7" href="/#work">كل الأعمال <Fragment set:html={arrow} /></a>
   )}
 </header>

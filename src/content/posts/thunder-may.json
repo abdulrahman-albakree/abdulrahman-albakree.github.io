@@ -1,0 +1,36 @@
+{
+  "published": true,
+  "slug": "thunder-may",
+  "order": 3,
+  "kind": "motion",
+  "title": "من قبل الأكشن",
+  "client": "ثندر",
+  "ratio": 0.75,
+  "about": "كاروسيل متحرك من ٦ شرائح عن الإنتاج الإعلاني، بألوان هوية ثندر ورسومات مسطّحة.",
+  "slides": [
+    {
+      "src": "/media/posts/thunder-may/01.mp4",
+      "poster": "/media/posts/thunder-may/01.jpg"
+    },
+    {
+      "src": "/media/posts/thunder-may/02.mp4",
+      "poster": "/media/posts/thunder-may/02.jpg"
+    },
+    {
+      "src": "/media/posts/thunder-may/03.mp4",
+      "poster": "/media/posts/thunder-may/03.jpg"
+    },
+    {
+      "src": "/media/posts/thunder-may/04.mp4",
+      "poster": "/media/posts/thunder-may/04.jpg"
+    },
+    {
+      "src": "/media/posts/thunder-may/05.mp4",
+      "poster": "/media/posts/thunder-may/05.jpg"
+    },
+    {
+      "src": "/media/posts/thunder-may/06.mp4",
+      "poster": "/media/posts/thunder-may/06.jpg"
+    }
+  ]
+}

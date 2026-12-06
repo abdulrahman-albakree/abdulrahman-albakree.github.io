@@ -1,0 +1,36 @@
+{
+  "published": true,
+  "slug": "aidaroos-ai",
+  "order": 8,
+  "kind": "static",
+  "title": "حتى يغيروا: الذكاء الاصطناعي",
+  "client": "محمد العيدروس",
+  "ratio": 0.62,
+  "about": "سلسلة أغلفة بأسلوب الورق والحبر لحلقات «حتى يغيروا».",
+  "slides": [
+    {
+      "src": "/media/posts/aidaroos-ai/01.jpg",
+      "poster": "/media/posts/aidaroos-ai/01-s.jpg"
+    },
+    {
+      "src": "/media/posts/aidaroos-ai/02.jpg",
+      "poster": "/media/posts/aidaroos-ai/02-s.jpg"
+    },
+    {
+      "src": "/media/posts/aidaroos-ai/03.jpg",
+      "poster": "/media/posts/aidaroos-ai/03-s.jpg"
+    },
+    {
+      "src": "/media/posts/aidaroos-ai/04.jpg",
+      "poster": "/media/posts/aidaroos-ai/04-s.jpg"
+    },
+    {
+      "src": "/media/posts/aidaroos-ai/05.jpg",
+      "poster": "/media/posts/aidaroos-ai/05-s.jpg"
+    },
+    {
+      "src": "/media/posts/aidaroos-ai/06.jpg",
+      "poster": "/media/posts/aidaroos-ai/06-s.jpg"
+    }
+  ]
+}

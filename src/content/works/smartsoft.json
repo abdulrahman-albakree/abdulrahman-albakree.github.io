@@ -1,5 +1,5 @@
 {
-  "published": true,
+  "published": false,
   "order": 6,
   "slug": "smartsoft",
   "title": "Smart soft",
@@ -42,5 +42,6 @@
       "poster": "/media/smartsoft/posters/logo.jpg"
     }
   ],
-  "frames": []
+  "frames": [],
+  "excludedReason": "تحريك شعار بسيط مدته ٨ ثواني، أضعف من باقي الأعمال ولا يعرض مهاراتك في القصص والواجهات. العميل باقي في قسم العملاء."
 }

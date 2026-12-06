@@ -1,5 +1,5 @@
 # لوحة تحكم الموقع (Pages CMS) — https://app.pagescms.org
-# أي حفظ من اللوحة يرسل تعديل لـ GitHub، وCloudflare ينشر الموقع تلقائياً خلال دقيقة أو دقيقتين.
+# أي حفظ من اللوحة يرسل تعديل لـ GitHub، والموقع ينشر نفسه تلقائياً خلال دقيقتين تقريباً.
 
 media:
   input: public/media
@@ -27,6 +27,10 @@ content:
         description: شيل العلامة عشان تخفي العمل بدون ما تحذفه.
         type: boolean
         default: true
+      - name: excludedReason
+        label: سبب الإخفاء (ملاحظة لك)
+        description: لو أخفيت العمل، اكتب ليش. ما يطلع في الموقع.
+        type: text
       - name: order
         label: الترتيب
         description: رقم أصغر = يطلع أول (١ هو الأول).
@@ -94,9 +98,14 @@ content:
         type: number
       - name: vimeo
         label: رقم الفيديو في فيميو
-        description: الأرقام اللي في آخر رابط فيميو، مثل 1238327140 — هذا الفيديو الكامل اللي يشتغل في صفحة العمل.
+        description: الأرقام اللي في آخر رابط فيميو، مثل 1238327140 — هذا الفيديو الكامل اللي يشتغل في صفحة العمل. لو فاضي يشتغل «الفيديو الكامل» تحت.
         type: string
-        required: true
+      - name: video
+        label: الفيديو الكامل (MP4، بديل فيميو)
+        description: يُستخدم بس لو ما فيه رقم فيميو. خله مضغوط (أقل من ٥MB).
+        type: file
+        options:
+          extensions: [mp4, webm]
       - name: behance
         label: رابط بيهانس
         type: string
@@ -189,6 +198,73 @@ content:
         label: شريط المشاهد (صور)
         type: image
         list: true
+
+  # ================= الكاروسيل والمنشورات =================
+  - name: posts
+    label: الكاروسيل والمنشورات
+    description: كل مجموعة شرائح في ملف. «متحرك» يطلع في قسم الكاروسيل المتحرك، و«ثابت» في قسم المنشورات.
+    type: collection
+    path: src/content/posts
+    format: json
+    filename: "{fields.slug}.json"
+    view:
+      primary: title
+      fields: [title, kind, order, published]
+      sort: [order]
+    fields:
+      - name: published
+        label: ظاهر في الموقع
+        type: boolean
+        default: true
+      - name: slug
+        label: اسم الملف
+        description: بالإنجليزي بدون مسافات، مثل sahlah-types
+        type: string
+        pattern:
+          regex: "^[a-z0-9-]+$"
+          message: حروف إنجليزية صغيرة وأرقام وشرطة (-) بس
+      - name: order
+        label: الترتيب
+        type: number
+        required: true
+      - name: kind
+        label: النوع
+        type: select
+        required: true
+        options:
+          values:
+            - value: motion
+              label: متحرك (كاروسيل متحرك)
+            - value: static
+              label: ثابت (منشورات)
+      - name: title
+        label: العنوان
+        type: string
+        required: true
+      - name: client
+        label: العميل
+        type: string
+      - name: ratio
+        label: نسبة الشريحة (عرض ÷ ارتفاع)
+        description: ٤:٥ = 0.8 · مربع = 1 · ٩:١٦ = 0.5625
+        type: number
+        default: 0.8
+      - name: about
+        label: نبذة قصيرة
+        type: text
+      - name: slides
+        label: الشرائح بالترتيب
+        type: object
+        list: true
+        fields:
+          - name: src
+            label: الشريحة (صورة JPG أو فيديو MP4)
+            type: file
+            options:
+              extensions: [jpg, jpeg, png, webp, mp4, webm]
+          - name: poster
+            label: صورة الغلاف (للفيديو فقط)
+            type: image
 
   # ================= بياناتي =================
   - name: site

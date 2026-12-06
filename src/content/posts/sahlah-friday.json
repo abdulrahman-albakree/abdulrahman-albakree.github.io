@@ -1,0 +1,40 @@
+{
+  "published": true,
+  "slug": "sahlah-friday",
+  "order": 6,
+  "kind": "static",
+  "title": "عروض الجمعة البيضاء",
+  "client": "سهلة",
+  "ratio": 0.8,
+  "about": "كاروسيل عروض من ٧ شرائح بأسعار الاشتراكات.",
+  "slides": [
+    {
+      "src": "/media/posts/sahlah-friday/01.jpg",
+      "poster": "/media/posts/sahlah-friday/01-s.jpg"
+    },
+    {
+      "src": "/media/posts/sahlah-friday/02.jpg",
+      "poster": "/media/posts/sahlah-friday/02-s.jpg"
+    },
+    {
+      "src": "/media/posts/sahlah-friday/03.jpg",
+      "poster": "/media/posts/sahlah-friday/03-s.jpg"
+    },
+    {
+      "src": "/media/posts/sahlah-friday/04.jpg",
+      "poster": "/media/posts/sahlah-friday/04-s.jpg"
+    },
+    {
+      "src": "/media/posts/sahlah-friday/05.jpg",
+      "poster": "/media/posts/sahlah-friday/05-s.jpg"
+    },
+    {
+      "src": "/media/posts/sahlah-friday/06.jpg",
+      "poster": "/media/posts/sahlah-friday/06-s.jpg"
+    },
+    {
+      "src": "/media/posts/sahlah-friday/07.jpg",
+      "poster": "/media/posts/sahlah-friday/07-s.jpg"
+    }
+  ]
+}

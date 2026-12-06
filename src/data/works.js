@@ -51,6 +51,26 @@ works.forEach((w) => {
   if (!w.frames.length) w.frames = null;
 });
 
+// Works hidden from the site (kept on disk with a reason, see "excludedReason")
+export const excluded = Object.values(files)
+  .filter((w) => w.published === false)
+  .map((w) => ({ title: w.title, reason: w.excludedReason || '' }));
+
+// ---------- Posts & animated carousels ----------
+const postFiles = import.meta.glob('../content/posts/*.json', { eager: true, import: 'default' });
+const allPosts = Object.entries(postFiles)
+  .map(([path, p]) => ({
+    ...p,
+    id: path.split('/').pop().replace(/\.json$/, ''),
+    order: Number(p.order) || 999,
+    ratio: Number(p.ratio) || 0.8,
+    slides: list(p.slides).filter((s) => s && s.src),
+  }))
+  .filter((p) => p.published !== false && p.slides.length)
+  .sort((a, b) => a.order - b.order);
+export const carousels = allPosts.filter((p) => p.kind === 'motion');
+export const posts = allPosts.filter((p) => p.kind !== 'motion');
+
 export const clients = list(clientsData.clients);
 
 export const filters = [

@@ -1,0 +1,32 @@
+{
+  "published": true,
+  "slug": "sahlah-who",
+  "order": 5,
+  "kind": "static",
+  "title": "مين سهلة؟",
+  "client": "سهلة",
+  "ratio": 0.8,
+  "about": "كاروسيل تعريفي من ٥ شرائح بواجهات بسيطة وتدرّجات الهوية.",
+  "slides": [
+    {
+      "src": "/media/posts/sahlah-who/01.jpg",
+      "poster": "/media/posts/sahlah-who/01-s.jpg"
+    },
+    {
+      "src": "/media/posts/sahlah-who/02.jpg",
+      "poster": "/media/posts/sahlah-who/02-s.jpg"
+    },
+    {
+      "src": "/media/posts/sahlah-who/03.jpg",
+      "poster": "/media/posts/sahlah-who/03-s.jpg"
+    },
+    {
+      "src": "/media/posts/sahlah-who/04.jpg",
+      "poster": "/media/posts/sahlah-who/04-s.jpg"
+    },
+    {
+      "src": "/media/posts/sahlah-who/05.jpg",
+      "poster": "/media/posts/sahlah-who/05-s.jpg"
+    }
+  ]
+}

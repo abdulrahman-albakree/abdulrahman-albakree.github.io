@@ -1,0 +1,83 @@
+{
+  "published": true,
+  "order": 2,
+  "slug": "ulama",
+  "title": "لباس علماء حضرموت",
+  "titleEn": "The Attire of Hadhramaut Scholars",
+  "type": "موشن ثقافي",
+  "tag": "موشن ثقافي",
+  "client": "",
+  "clientFull": "",
+  "year": "٢٠٢٦",
+  "duration": "١:٢١ دقيقة",
+  "tools": "After Effects · Premiere",
+  "orientation": "v",
+  "orientationLabel": "عمودي ٩:١٦",
+  "ratio": 0.5625,
+  "vimeo": "",
+  "video": "/media/ulama/full.mp4",
+  "behance": "",
+  "about": "فيديو موشن هادئ يعرّف بلباس علماء حضرموت قطعة قطعة: العمامة والثوب الأبيض والعصا، على خلفيات فاتحة بنقوش تراثية وكاميرا تتنقّل بين اللوحات.",
+  "aboutEn": "A calm motion piece introducing the traditional attire of Hadhramaut scholars, piece by piece, on light heritage-patterned boards.",
+  "filters": [
+    "reels",
+    "stories"
+  ],
+  "skills": [
+    "Motion Graphics",
+    "Arabic Typography",
+    "3D Camera",
+    "Cultural Storytelling"
+  ],
+  "ticker": [
+    "العمامة",
+    "الثوب الأبيض",
+    "العصا",
+    "حضرموت",
+    "بالسكينة والوقار"
+  ],
+  "color": "#E9DFC8",
+  "ink": "#151312",
+  "thumb": "/media/thumbs/ulama.jpg",
+  "clip": "/media/ulama/intro.mp4",
+  "clipPoster": "/media/ulama/posters/intro.jpg",
+  "slides": [],
+  "gallery": [
+    {
+      "video": "/media/ulama/intro.mp4",
+      "poster": "/media/ulama/posters/intro.jpg"
+    },
+    {
+      "video": "/media/ulama/robe.mp4",
+      "poster": "/media/ulama/posters/robe.jpg"
+    },
+    {
+      "video": "/media/ulama/turban.mp4",
+      "poster": "/media/ulama/posters/turban.jpg"
+    },
+    {
+      "video": "/media/ulama/home.mp4",
+      "poster": "/media/ulama/posters/home.jpg"
+    },
+    {
+      "video": "/media/ulama/staff.mp4",
+      "poster": "/media/ulama/posters/staff.jpg"
+    },
+    {
+      "video": "/media/ulama/close.mp4",
+      "poster": "/media/ulama/posters/close.jpg"
+    }
+  ],
+  "frames": [
+    "/media/ulama/frames/f_3.jpg",
+    "/media/ulama/frames/f_10.jpg",
+    "/media/ulama/frames/f_18.jpg",
+    "/media/ulama/frames/f_26.jpg",
+    "/media/ulama/frames/f_34.jpg",
+    "/media/ulama/frames/f_42.jpg",
+    "/media/ulama/frames/f_50.jpg",
+    "/media/ulama/frames/f_58.jpg",
+    "/media/ulama/frames/f_66.jpg",
+    "/media/ulama/frames/f_74.jpg"
+  ]
+}

@@ -1,0 +1,34 @@
+---
+// A carousel / post set: stacked cover card that opens the full set in the viewer dialog.
+import Clip from './Clip.astro';
+interface Props { p: any; i: number; }
+const { p, i } = Astro.props;
+const cover = p.slides[0];
+const isVideo = (s: string) => /\.(mp4|webm)$/i.test(s);
+const tilt = ['-1.5deg', '1.2deg', '-.8deg', '1.6deg'][i % 4];
+---
+<article class="deck reveal" style={`--tilt:${tilt};--ratio:${p.ratio};--rd:${(i % 4) * 0.08}s`}>
+  <button type="button" class="deck-open" data-deck={p.id} aria-label={`افتح «${p.title}» — ${p.slides.length} شرائح`}>
+    <span class="deck-stack" aria-hidden="true"><i></i><i></i></span>
+    <span class="deck-cover">
+      {isVideo(cover.src)
+        ? <Clip src={cover.src} poster={cover.poster} />
+        : <img src={cover.poster || cover.src} alt="" loading="lazy" decoding="async" />}
+      <span class="deck-count d7">{p.slides.length} شرائح</span>
+    </span>
+  </button>
+  <div class="deck-body">
+    <h3 class="d deck-title">{p.title}</h3>
+    <span class="deck-client">{p.client}</span>
+  </div>
+  <template data-slides={p.id}>
+    {p.slides.map((s: any, k: number) => (
+      <figure class="v-slide" style={`aspect-ratio:${p.ratio}`}>
+        {isVideo(s.src)
+          ? <video class="clip" data-src={s.src} poster={s.poster} muted loop playsinline preload="none" aria-label={`شريحة ${k + 1} من ${p.slides.length}`}></video>
+          : <img src={s.src} alt={`${p.title} — شريحة ${k + 1} من ${p.slides.length}`} loading="lazy" decoding="async" />}
+      </figure>
+    ))}
+  </template>
+  <p hidden data-about={p.id}>{p.about}</p>
+</article>

@@ -9,6 +9,11 @@
     "preview": "astro preview"
   },
   "dependencies": {
+    "@astrojs/sitemap": "^3.7.7",
+    "@fontsource/aref-ruqaa": "^5.3.1",
+    "@fontsource/baloo-bhaijaan-2": "^5.3.1",
+    "@fontsource/caveat": "^5.3.1",
+    "@fontsource/rubik": "^5.3.1",
     "astro": "^5.18.2"
   }
 }

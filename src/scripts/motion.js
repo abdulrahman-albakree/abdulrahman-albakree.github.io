@@ -128,3 +128,60 @@ if (form) {
 }
 
 if (reduce) root.classList.add('reduced');
+
+/* 8) Viewer for carousels & posts (native <dialog>, swipe with scroll-snap). */
+const viewer = document.getElementById('viewer');
+if (viewer && typeof viewer.showModal === 'function') {
+  const track = viewer.querySelector('.viewer-track');
+  const count = viewer.querySelector('.viewer-count');
+  let total = 0;
+  const vvio = new IntersectionObserver((entries) => {
+    entries.forEach((e) => {
+      const v = e.target;
+      if (e.isIntersecting) { if (v.dataset.src && !v.src) v.src = v.dataset.src; const p = v.play(); if (p) p.catch(() => {}); }
+      else v.pause();
+    });
+  }, { root: track, threshold: 0.6 });
+  const current = () => {
+    const slides = [...track.children];
+    const mid = track.getBoundingClientRect().left + track.clientWidth / 2;
+    let best = 0, dist = Infinity;
+    slides.forEach((s, i) => { const r = s.getBoundingClientRect(); const d = Math.abs(r.left + r.width / 2 - mid); if (d < dist) { dist = d; best = i; } });
+    return best;
+  };
+  const update = () => { count.textContent = `${(current() + 1).toLocaleString('ar-EG')} / ${total.toLocaleString('ar-EG')}`; };
+  const go = (dir) => { const i = Math.max(0, Math.min(total - 1, current() + dir)); track.children[i].scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', inline: 'center', block: 'nearest' }); };
+  let opener = null;
+  document.addEventListener('click', (ev) => {
+    const btn = ev.target.closest('[data-deck]');
+    if (!btn) return;
+    const id = btn.dataset.deck;
+    const deck = btn.closest('.deck');
+    const tpl = deck.querySelector(`template[data-slides="${id}"]`);
+    track.replaceChildren(tpl.content.cloneNode(true));
+    total = track.children.length;
+    viewer.querySelector('.viewer-title').textContent = deck.querySelector('.deck-title').textContent;
+    viewer.querySelector('.viewer-client').textContent = deck.querySelector('.deck-client').textContent;
+    viewer.querySelector('.viewer-about').textContent = (deck.querySelector(`[data-about="${id}"]`) || {}).textContent || '';
+    opener = btn;
+    viewer.showModal();
+    track.scrollLeft = 0;
+    track.querySelectorAll('video').forEach((v) => vvio.observe(v));
+    update();
+    track.focus({ preventScroll: true });
+  });
+  track.addEventListener('scroll', () => requestAnimationFrame(update), { passive: true });
+  viewer.querySelector('[data-next]').addEventListener('click', () => go(1));
+  viewer.querySelector('[data-prev]').addEventListener('click', () => go(-1));
+  viewer.querySelector('[data-close]').addEventListener('click', () => viewer.close());
+  viewer.addEventListener('click', (ev) => { if (ev.target === viewer) viewer.close(); });
+  viewer.addEventListener('keydown', (ev) => {
+    if (ev.key === 'ArrowLeft') { ev.preventDefault(); go(1); }
+    if (ev.key === 'ArrowRight') { ev.preventDefault(); go(-1); }
+  });
+  viewer.addEventListener('close', () => {
+    track.querySelectorAll('video').forEach((v) => { v.pause(); vvio.unobserve(v); });
+    track.replaceChildren();
+    if (opener) opener.focus();
+  });
+}

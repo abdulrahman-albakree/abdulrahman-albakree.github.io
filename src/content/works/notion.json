@@ -1,6 +1,6 @@
 {
   "published": true,
-  "order": 4,
+  "order": 8,
   "slug": "notion",
   "title": "Notion",
   "titleEn": "From Chaos to Organization",
@@ -36,8 +36,8 @@
   "color": "#FF9FD6",
   "ink": "#151312",
   "thumb": "/media/thumbs/notion.jpg",
-  "clip": "/media/notion/chaos.mp4",
-  "clipPoster": "/media/notion/posters/chaos.jpg",
+  "clip": "/media/notion/order.mp4",
+  "clipPoster": "/media/notion/posters/order.jpg",
   "slides": [],
   "gallery": [
     {

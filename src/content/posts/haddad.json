@@ -1,0 +1,40 @@
+{
+  "published": true,
+  "slug": "haddad",
+  "order": 4,
+  "kind": "static",
+  "title": "منشورات الطاقة الشمسية",
+  "client": "مؤسسة الحداد",
+  "ratio": 0.8,
+  "about": "سلسلة منشورات لمؤسسة الحداد للطاقة المتجددة، منها إعلان بطارية Dyness PowerBrick.",
+  "slides": [
+    {
+      "src": "/media/posts/haddad/01.jpg",
+      "poster": "/media/posts/haddad/01-s.jpg"
+    },
+    {
+      "src": "/media/posts/haddad/02.jpg",
+      "poster": "/media/posts/haddad/02-s.jpg"
+    },
+    {
+      "src": "/media/posts/haddad/03.jpg",
+      "poster": "/media/posts/haddad/03-s.jpg"
+    },
+    {
+      "src": "/media/posts/haddad/04.jpg",
+      "poster": "/media/posts/haddad/04-s.jpg"
+    },
+    {
+      "src": "/media/posts/haddad/05.jpg",
+      "poster": "/media/posts/haddad/05-s.jpg"
+    },
+    {
+      "src": "/media/posts/haddad/06.jpg",
+      "poster": "/media/posts/haddad/06-s.jpg"
+    },
+    {
+      "src": "/media/posts/haddad/07.jpg",
+      "poster": "/media/posts/haddad/07-s.jpg"
+    }
+  ]
+}
