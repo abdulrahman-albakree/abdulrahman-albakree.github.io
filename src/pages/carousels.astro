@@ -1,0 +1,25 @@
+---
+import Base from '../layouts/Base.astro';
+import Header from '../components/Header.astro';
+import Deck from '../components/Deck.astro';
+import Viewer from '../components/Viewer.astro';
+import PageMore from '../components/PageMore.astro';
+import { carousels } from '../data/works.js';
+import '../styles/home.css';
+---
+<Base title="كاروسيل متحرك — عبدالرحمن البكري" description="كاروسيل متحرك صممته وحرّكته لعلامات تجارية: سهلة، ثندر، زحل وغيرها.">
+  <Header current="carousels" />
+  <main id="main">
+    <section class="page-head wrap">
+      <h1 class="d words">كاروسيل <span class="c-o">متحرك</span></h1>
+      <p class="reveal">منشورات سوشال بشرائح متحركة: كل شريحة تتحرك لحالها وتشد المتابع يسحب للي بعدها. اضغط على أي مجموعة وتصفّحها.</p>
+    </section>
+    <section class="decks wrap page-list" aria-label="كاروسيل متحرك">
+      <div class="deck-row deck-row--motion">
+        {carousels.map((x, i) => <Deck p={x} i={i} />)}
+      </div>
+    </section>
+    <PageMore current="carousels" />
+    <Viewer />
+  </main>
+</Base>

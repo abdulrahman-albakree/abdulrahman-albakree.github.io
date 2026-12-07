@@ -26,6 +26,7 @@ export const works = Object.entries(files)
       thumb,
       order: Number(w.order) || 999,
       published: w.published !== false,
+      featured: w.featured === true,
       filters: list(w.filters),
       skills: list(w.skills),
       ticker: list(w.ticker).length ? list(w.ticker) : [w.title],
@@ -64,12 +65,34 @@ const allPosts = Object.entries(postFiles)
     id: path.split('/').pop().replace(/\.json$/, ''),
     order: Number(p.order) || 999,
     ratio: Number(p.ratio) || 0.8,
+    featured: p.featured === true,
     slides: list(p.slides).filter((s) => s && s.src),
   }))
   .filter((p) => p.published !== false && p.slides.length)
   .sort((a, b) => a.order - b.order);
 export const carousels = allPosts.filter((p) => p.kind === 'motion');
 export const posts = allPosts.filter((p) => p.kind !== 'motion');
+
+// ---------- Reels (my own edited reels) ----------
+const reelFiles = import.meta.glob('../content/reels/*.json', { eager: true, import: 'default' });
+export const reels = Object.entries(reelFiles)
+  .map(([path, r]) => ({
+    ...r,
+    id: path.split('/').pop().replace(/\.json$/, ''),
+    order: Number(r.order) || 999,
+    ratio: Number(r.ratio) || 9 / 16,
+    featured: r.featured === true,
+  }))
+  .filter((r) => r.published !== false && r.video)
+  .sort((a, b) => a.order - b.order);
+
+// Home page shows the highlights only; each section's own page shows everything.
+// Sign is the hero feature on home, so it is left out of the home grid (no repeats).
+const pick = (arr, n) => { const f = arr.filter((x) => x.featured); return (f.length ? f : arr).slice(0, n); };
+export const homeWorks = pick(works.filter((w) => w.slug !== 'sign'), 4);
+export const homeCarousels = pick(carousels, 3);
+export const homePosts = pick(posts, 3);
+export const homeReels = pick(reels, 3);
 
 export const clients = list(clientsData.clients);
 

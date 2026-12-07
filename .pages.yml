@@ -27,6 +27,11 @@ content:
         description: شيل العلامة عشان تخفي العمل بدون ما تحذفه.
         type: boolean
         default: true
+      - name: featured
+        label: يظهر في الرئيسية
+        description: الرئيسية تعرض أهم ٤ أعمال بس. البقية تظهر في صفحة «الأعمال».
+        type: boolean
+        default: false
       - name: excludedReason
         label: سبب الإخفاء (ملاحظة لك)
         description: لو أخفيت العمل، اكتب ليش. ما يطلع في الموقع.
@@ -216,6 +221,11 @@ content:
         label: ظاهر في الموقع
         type: boolean
         default: true
+      - name: featured
+        label: يظهر في الرئيسية
+        description: الرئيسية تعرض ٣ من كل نوع بس. البقية في صفحة الكاروسيل أو المنشورات.
+        type: boolean
+        default: false
       - name: slug
         label: اسم الملف
         description: بالإنجليزي بدون مسافات، مثل sahlah-types
@@ -265,6 +275,73 @@ content:
           - name: poster
             label: صورة الغلاف (للفيديو فقط)
             type: image
+
+  # ================= مونتاج الريلز =================
+  - name: reels
+    label: مونتاج الريلز
+    description: ريلز من تصويري ومونتاجي. كل ريل في ملف.
+    type: collection
+    path: src/content/reels
+    format: json
+    filename: "{fields.slug}.json"
+    view:
+      primary: title
+      fields: [title, order, featured, published]
+      sort: [order]
+    fields:
+      - name: published
+        label: ظاهر في الموقع
+        type: boolean
+        default: true
+      - name: featured
+        label: يظهر في الرئيسية
+        description: الرئيسية تعرض ٣ ريلز بس. البقية في صفحة «الريلز».
+        type: boolean
+        default: false
+      - name: slug
+        label: اسم الملف
+        description: بالإنجليزي بدون مسافات، مثل ticktick
+        type: string
+        pattern:
+          regex: "^[a-z0-9-]+$"
+          message: حروف إنجليزية صغيرة وأرقام وشرطة (-) بس
+      - name: order
+        label: الترتيب
+        type: number
+        required: true
+      - name: title
+        label: العنوان
+        type: string
+        required: true
+      - name: client
+        label: الجهة
+        type: string
+        default: حسابي على السوشال
+      - name: ratio
+        label: نسبة الفيديو (عرض ÷ ارتفاع)
+        description: عمودي ٩:١٦ = 0.5625 · ٤:٣ = 1.3333
+        type: number
+        default: 0.5625
+      - name: duration
+        label: المدة
+        description: مثل «٤٨ ثانية» أو «١:٢٨ دقيقة».
+        type: string
+      - name: video
+        label: الريل كامل (MP4 مضغوط بصوت)
+        type: file
+        options:
+          extensions: [mp4, webm]
+      - name: clip
+        label: مقطع المعاينة (MP4 قصير بدون صوت)
+        type: file
+        options:
+          extensions: [mp4, webm]
+      - name: poster
+        label: صورة الغلاف
+        type: image
+      - name: about
+        label: نبذة قصيرة
+        type: text
 
   # ================= بياناتي =================
   - name: site

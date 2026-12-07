@@ -1,0 +1,26 @@
+---
+import Base from '../../layouts/Base.astro';
+import Header from '../../components/Header.astro';
+import WorkCard from '../../components/WorkCard.astro';
+import PageMore from '../../components/PageMore.astro';
+import { works, filters } from '../../data/works.js';
+import '../../styles/home.css';
+---
+<Base title="أعمال الموشن — عبدالرحمن البكري" description="كل أعمال الموشن جرافيك لعبدالرحمن البكري: إعلانات، قصص علامات، هويات متحركة وتحريك واجهات.">
+  <Header current="work" />
+  <main id="main">
+    <section class="page-head wrap">
+      <h1 class="d words"><span class="c-o">أعمال</span> <span class="c-p">الموشن</span></h1>
+      <p class="reveal">إعلانات وقصص علامات وهويات متحركة وتحريك واجهات. اضغط على أي عمل عشان تشوفه كامل مع قصته.</p>
+      <div class="filters d7 reveal" role="group" aria-label="تصنيف الأعمال" data-filters>
+        {filters.map((f, i) => <button type="button" data-f={f.id} aria-pressed={i === 0 ? 'true' : 'false'}>{f.label}</button>)}
+      </div>
+    </section>
+    <section class="work wrap page-list" aria-label="كل الأعمال">
+      <div class="showcase">
+        {works.map((w, i) => <WorkCard w={w} i={i} />)}
+      </div>
+    </section>
+    <PageMore current="work" />
+  </main>
+</Base>

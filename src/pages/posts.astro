@@ -1,0 +1,25 @@
+---
+import Base from '../layouts/Base.astro';
+import Header from '../components/Header.astro';
+import Deck from '../components/Deck.astro';
+import Viewer from '../components/Viewer.astro';
+import PageMore from '../components/PageMore.astro';
+import { posts } from '../data/works.js';
+import '../styles/home.css';
+---
+<Base title="منشورات سوشال — عبدالرحمن البكري" description="منشورات وكاروسيل ثابت صممته لعلامات تجارية وصنّاع محتوى.">
+  <Header current="posts" />
+  <main id="main">
+    <section class="page-head wrap">
+      <h1 class="d words">منشورات <span class="c-o">سوشال</span></h1>
+      <p class="reveal">تصاميم منشورات وكاروسيل ثابت لعلامات تجارية وصنّاع محتوى. اضغط على أي مجموعة عشان تتصفّح شرائحها.</p>
+    </section>
+    <section class="decks wrap page-list" aria-label="منشورات سوشال">
+      <div class="deck-row deck-row--posts">
+        {posts.map((x, i) => <Deck p={x} i={i} />)}
+      </div>
+    </section>
+    <PageMore current="posts" />
+    <Viewer />
+  </main>
+</Base>

@@ -50,5 +50,6 @@
       "poster": "/media/sahlah/posters/cards.jpg"
     }
   ],
-  "frames": []
+  "frames": [],
+  "featured": false
 }

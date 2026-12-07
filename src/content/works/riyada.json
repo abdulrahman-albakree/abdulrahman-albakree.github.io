@@ -40,5 +40,6 @@
   "clipPoster": "",
   "slides": [],
   "gallery": [],
-  "frames": []
+  "frames": [],
+  "featured": false
 }

@@ -1,0 +1,29 @@
+{
+  "published": true,
+  "featured": false,
+  "slug": "my-move",
+  "order": 5,
+  "kind": "motion",
+  "title": "مشروعك يحتاج يتحرك",
+  "client": "محتوى شخصي",
+  "ratio": 0.8,
+  "about": "كاروسيل متحرك من ٤ شرائح لحسابي: كل شريحة تعرض خدمة (تحريك شعارات، تحريك واجهات) بحركة وتايبوغرافي.",
+  "slides": [
+    {
+      "src": "/media/posts/my-move/01.mp4",
+      "poster": "/media/posts/my-move/01.jpg"
+    },
+    {
+      "src": "/media/posts/my-move/02.mp4",
+      "poster": "/media/posts/my-move/02.jpg"
+    },
+    {
+      "src": "/media/posts/my-move/03.mp4",
+      "poster": "/media/posts/my-move/03.jpg"
+    },
+    {
+      "src": "/media/posts/my-move/04.mp4",
+      "poster": "/media/posts/my-move/04.jpg"
+    }
+  ]
+}

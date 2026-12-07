@@ -4,7 +4,10 @@ import Header from '../components/Header.astro';
 import Clip from '../components/Clip.astro';
 import Vimeo from '../components/Vimeo.astro';
 import Deck from '../components/Deck.astro';
-import { works, filters, site, clients, carousels, posts } from '../data/works.js';
+import WorkCard from '../components/WorkCard.astro';
+import ReelCard from '../components/ReelCard.astro';
+import Viewer from '../components/Viewer.astro';
+import { works, site, clients, homeWorks, homeCarousels, homePosts, homeReels } from '../data/works.js';
 import '../styles/home.css';
 
 const sign = works.find((w) => w.slug === 'sign') || works[0];
@@ -16,7 +19,7 @@ const waIcon = '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stro
 const wa = site.whatsapp ? `https://wa.me/${site.whatsapp}?text=${encodeURIComponent('مرحباً عبدالرحمن، شفت موقعك وعندي مشروع')}` : '#contact';
 ---
 <Base title="عبدالرحمن البكري — مصمم موشن جرافيك">
-  <Header home />
+  <Header />
   <main id="main">
 
   <!-- ============ HERO ============ -->
@@ -111,57 +114,52 @@ const wa = site.whatsapp ? `https://wa.me/${site.whatsapp}?text=${encodeURICompo
   <section id="work" class="work wrap" aria-labelledby="work-title">
     <div class="work-head">
       <h2 id="work-title" class="d words"><span class="c-o">أعمال</span> <span class="c-p underline">مختارة<svg aria-hidden="true" viewBox="0 0 320 30" preserveAspectRatio="none" fill="none" stroke="#FFC42E" stroke-width="9" stroke-linecap="round"><path d="M6 18 C 90 6, 220 8, 314 16"/></svg></span></h2>
-      <div class="filters d7 reveal" role="group" aria-label="تصنيف الأعمال" data-filters>
-        {filters.map((f, i) => <button type="button" data-f={f.id} aria-pressed={i === 0 ? 'true' : 'false'}>{f.label}</button>)}
-      </div>
     </div>
-
     <div class="showcase">
-      {works.map((w, i) => (
-        <a href={`/work/${w.slug}/`} class="pc reveal" style={`--rd:${(i % 4) * 0.08}s`} data-tags={w.filters.join(' ')}
-           aria-label={`${w.title}${w.client ? ' لـ' + w.client : ''} — شوف العمل`}>
-          <div class="pc-media" style={`background:${w.color}`}>
-            <span class="pill d7 pc-type">{w.tag}</span>
-            <div class={`pc-frame pc-frame--${w.orientation}`} style={`rotate:${i % 2 ? '3deg' : '-3deg'};${w.orientation === 'v' ? `aspect-ratio:${w.ratio}` : ''}`}>
-              {w.clip
-                ? <Clip src={w.clip.src} poster={w.clip.poster} />
-                : <img src={w.thumb} alt="" loading="lazy" decoding="async" />}
-            </div>
-          </div>
-          <div class="pc-body">
-            <span class="d pc-title">{w.title}</span>
-            <span class="cv pc-en" dir="ltr">{w.titleEn}</span>
-            <div class="pc-meta">{[w.client, w.duration].filter(Boolean).map((m) => <span>{m}</span>)}</div>
-            <div class="pc-go"><span class="d7">شوف العمل <Fragment set:html={arrow} /></span></div>
-          </div>
-        </a>
-      ))}
+      {homeWorks.map((w, i) => <WorkCard w={w} i={i} />)}
     </div>
+    <div class="see-all reveal"><a class="btn btn--yellow d7" href="/work/">كل أعمال الموشن ({works.length}) <Fragment set:html={arrow} /></a></div>
   </section>
 
   <!-- ============ ANIMATED CAROUSELS ============ -->
-  {carousels.length > 0 && (
+  {homeCarousels.length > 0 && (
     <section id="carousels" class="decks wrap" aria-labelledby="car-title">
       <div class="decks-head">
         <h2 id="car-title" class="d words">كاروسيل <span class="c-o">متحرك</span></h2>
         <p class="reveal">منشورات سوشال بشرائح متحركة: كل شريحة تتحرك لحالها وتشد المتابع يسحب للي بعدها.</p>
       </div>
       <div class="deck-row deck-row--motion">
-        {carousels.map((p, i) => <Deck p={p} i={i} />)}
+        {homeCarousels.map((p, i) => <Deck p={p} i={i} />)}
       </div>
+      <div class="see-all reveal"><a class="btn d7" href="/carousels/">كل الكاروسيل المتحرك <Fragment set:html={arrow} /></a></div>
     </section>
   )}
 
   <!-- ============ POSTS ============ -->
-  {posts.length > 0 && (
+  {homePosts.length > 0 && (
     <section id="posts" class="decks wrap" aria-labelledby="posts-title">
       <div class="decks-head">
         <h2 id="posts-title" class="d words"><span class="c-p">منشورات</span> سوشال</h2>
         <p class="reveal">تصاميم منشورات وكاروسيل ثابت لعلامات تجارية وصنّاع محتوى. اضغط على أي مجموعة عشان تتصفّح شرائحها.</p>
       </div>
       <div class="deck-row deck-row--posts">
-        {posts.map((p, i) => <Deck p={p} i={i} />)}
+        {homePosts.map((p, i) => <Deck p={p} i={i} />)}
       </div>
+      <div class="see-all reveal"><a class="btn d7" href="/posts/">كل المنشورات <Fragment set:html={arrow} /></a></div>
+    </section>
+  )}
+
+  <!-- ============ REELS ============ -->
+  {homeReels.length > 0 && (
+    <section id="reels" class="decks wrap" aria-labelledby="reels-title">
+      <div class="decks-head">
+        <h2 id="reels-title" class="d words">مونتاج <span class="c-o">ريلز</span></h2>
+        <p class="reveal">ريلز من تصويري ومونتاجي: قص على الإيقاع، نصوص متحركة، تلوين وتصميم صوتي. اضغط وشغّل بالصوت.</p>
+      </div>
+      <div class="deck-row deck-row--reels">
+        {homeReels.map((r, i) => <ReelCard r={r} i={i} />)}
+      </div>
+      <div class="see-all reveal"><a class="btn d7" href="/reels/">كل الريلز <Fragment set:html={arrow} /></a></div>
     </section>
   )}
 
@@ -247,20 +245,7 @@ const wa = site.whatsapp ? `https://wa.me/${site.whatsapp}?text=${encodeURICompo
     </form>
   </section>
 
-  <!-- viewer for carousels & posts -->
-  <dialog class="viewer" id="viewer" aria-label="عارض الشرائح">
-    <div class="viewer-top">
-      <div><strong class="d7 viewer-title"></strong> <span class="viewer-client"></span></div>
-      <span class="viewer-count d7" aria-live="polite"></span>
-      <button type="button" class="viewer-close" data-close aria-label="إغلاق">✕</button>
-    </div>
-    <div class="viewer-track" tabindex="0"></div>
-    <p class="viewer-about"></p>
-    <div class="viewer-nav">
-      <button type="button" class="btn btn--sm d7" data-prev aria-label="الشريحة السابقة">→</button>
-      <button type="button" class="btn btn--sm btn--yellow d7" data-next aria-label="الشريحة التالية">←</button>
-    </div>
-  </dialog>
+  <Viewer />
 
   </main>
 </Base>

@@ -1,7 +1,7 @@
 {
-  "published": false,
+  "published": true,
   "slug": "sahlah-ai-book",
-  "order": 7,
+  "order": 4,
   "kind": "static",
   "title": "كتيب الذكاء الاصطناعي",
   "client": "سهلة",
@@ -37,5 +37,5 @@
       "poster": "/media/posts/sahlah-ai-book/07-s.jpg"
     }
   ],
-  "excludedReason": "مكرر لسهلة (واحد لكل عميل)."
+  "featured": false
 }

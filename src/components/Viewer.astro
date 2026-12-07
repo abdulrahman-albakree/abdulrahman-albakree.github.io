@@ -1,0 +1,14 @@
+<!-- viewer for carousels, posts and reels (opened by any [data-deck] button, see motion.js) -->
+<dialog class="viewer" id="viewer" aria-label="عارض الشرائح">
+  <div class="viewer-top">
+    <div><strong class="d7 viewer-title"></strong> <span class="viewer-client"></span></div>
+    <span class="viewer-count d7" aria-live="polite"></span>
+    <button type="button" class="viewer-close" data-close aria-label="إغلاق">✕</button>
+  </div>
+  <div class="viewer-track" tabindex="0"></div>
+  <p class="viewer-about"></p>
+  <div class="viewer-nav">
+    <button type="button" class="btn btn--sm d7" data-prev aria-label="الشريحة السابقة">→</button>
+    <button type="button" class="btn btn--sm btn--yellow d7" data-next aria-label="الشريحة التالية">←</button>
+  </div>
+</dialog>

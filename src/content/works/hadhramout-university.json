@@ -63,5 +63,6 @@
       "poster": "/media/hu/posters/logo.jpg"
     }
   ],
-  "frames": []
+  "frames": [],
+  "featured": true
 }

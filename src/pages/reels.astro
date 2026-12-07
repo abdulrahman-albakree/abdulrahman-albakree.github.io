@@ -1,0 +1,25 @@
+---
+import Base from '../layouts/Base.astro';
+import Header from '../components/Header.astro';
+import ReelCard from '../components/ReelCard.astro';
+import Viewer from '../components/Viewer.astro';
+import PageMore from '../components/PageMore.astro';
+import { reels } from '../data/works.js';
+import '../styles/home.css';
+---
+<Base title="مونتاج ريلز — عبدالرحمن البكري" description="ريلز من تصوير ومونتاج عبدالرحمن البكري: قص على الإيقاع، نصوص متحركة، تلوين وتصميم صوتي.">
+  <Header current="reels" />
+  <main id="main">
+    <section class="page-head wrap">
+      <h1 class="d words">مونتاج <span class="c-o">ريلز</span></h1>
+      <p class="reveal">ريلز من تصويري ومونتاجي: قص على الإيقاع، نصوص متحركة، تلوين وتصميم صوتي. اضغط على أي ريل وشغّله بالصوت.</p>
+    </section>
+    <section class="decks wrap page-list" aria-label="مونتاج ريلز">
+      <div class="deck-row deck-row--reels">
+        {reels.map((x, i) => <ReelCard r={x} i={i} />)}
+      </div>
+    </section>
+    <PageMore current="reels" />
+    <Viewer />
+  </main>
+</Base>

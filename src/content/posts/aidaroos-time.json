@@ -1,7 +1,7 @@
 {
-  "published": false,
+  "published": true,
   "slug": "aidaroos-time",
-  "order": 9,
+  "order": 5,
   "kind": "static",
   "title": "حتى يغيروا: تنظيم الوقت",
   "client": "محمد العيدروس",
@@ -41,5 +41,5 @@
       "poster": "/media/posts/aidaroos-time/08-s.jpg"
     }
   ],
-  "excludedReason": "مكرر للعيدروس «حتى يغيروا» (واحد لكل عميل)."
+  "featured": false
 }

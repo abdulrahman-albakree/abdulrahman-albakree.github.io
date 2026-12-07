@@ -1,0 +1,24 @@
+---
+// One motion work in the grid (home highlights + the full /work/ page).
+import Clip from './Clip.astro';
+interface Props { w: any; i: number; }
+const { w, i } = Astro.props;
+const arrow = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>';
+---
+<a href={`/work/${w.slug}/`} class="pc reveal" style={`--rd:${(i % 4) * 0.08}s`} data-tags={w.filters.join(' ')}
+   aria-label={`${w.title}${w.client ? ' لـ' + w.client : ''} — شوف العمل`}>
+  <div class="pc-media" style={`background:${w.color}`}>
+    <span class="pill d7 pc-type">{w.tag}</span>
+    <div class={`pc-frame pc-frame--${w.orientation}`} style={`rotate:${i % 2 ? '3deg' : '-3deg'};${w.orientation === 'v' ? `aspect-ratio:${w.ratio}` : ''}`}>
+      {w.clip
+        ? <Clip src={w.clip.src} poster={w.clip.poster} />
+        : <img src={w.thumb} alt="" loading="lazy" decoding="async" />}
+    </div>
+  </div>
+  <div class="pc-body">
+    <span class="d pc-title">{w.title}</span>
+    <span class="cv pc-en" dir="ltr">{w.titleEn}</span>
+    <div class="pc-meta">{[w.client, w.duration].filter(Boolean).map((m) => <span>{m}</span>)}</div>
+    <div class="pc-go"><span class="d7">شوف العمل <Fragment set:html={arrow} /></span></div>
+  </div>
+</a>

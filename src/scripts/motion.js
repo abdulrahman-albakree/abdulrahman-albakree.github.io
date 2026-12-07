@@ -164,8 +164,10 @@ if (viewer && typeof viewer.showModal === 'function') {
     const tpl = deck.querySelector(`template[data-slides="${id}"]`);
     track.replaceChildren(tpl.content.cloneNode(true));
     total = track.children.length;
-    viewer.querySelector('.viewer-title').textContent = deck.querySelector('.deck-title').textContent;
-    viewer.querySelector('.viewer-client').textContent = deck.querySelector('.deck-client').textContent;
+    const txt = (sel) => (deck.querySelector(sel) || {}).textContent || '';
+    viewer.querySelector('.viewer-title').textContent = txt('.deck-title');
+    viewer.querySelector('.viewer-client').textContent = txt('.deck-client');
+    viewer.classList.toggle('single', total === 1);
     viewer.querySelector('.viewer-about').textContent = (deck.querySelector(`[data-about="${id}"]`) || {}).textContent || '';
     opener = btn;
     viewer.showModal();

@@ -1,0 +1,26 @@
+---
+// One of my edited reels: muted looping preview, opens the full reel (with sound) in the viewer.
+import Clip from './Clip.astro';
+interface Props { r: any; i: number; }
+const { r, i } = Astro.props;
+const wide = r.ratio > 1;
+---
+<article class={`deck reel reveal${wide ? ' reel--wide' : ''}`} style={`--ratio:${r.ratio};--rd:${(i % 4) * 0.08}s`}>
+  <button type="button" class="deck-open" data-deck={`reel-${r.id}`} aria-label={`شغّل «${r.title}»`}>
+    <span class="deck-cover">
+      {r.clip ? <Clip src={r.clip} poster={r.poster} /> : <img src={r.poster} alt="" loading="lazy" decoding="async" />}
+      <span class="reel-play" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+      {r.duration && <span class="deck-count d7">{r.duration}</span>}
+    </span>
+  </button>
+  <div class="deck-body">
+    <h3 class="d deck-title">{r.title}</h3>
+    {r.client && <span class="deck-client">{r.client}</span>}
+  </div>
+  <template data-slides={`reel-${r.id}`}>
+    <figure class={`v-slide${wide ? ' v-slide--wide' : ''}`} style={`aspect-ratio:${r.ratio}`}>
+      <video class="reel-full" data-src={r.video} poster={r.poster} controls playsinline preload="none" aria-label={r.title}></video>
+    </figure>
+  </template>
+  <p hidden data-about={`reel-${r.id}`}>{r.about}</p>
+</article>
