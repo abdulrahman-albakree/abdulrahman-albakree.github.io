@@ -1,8 +1,8 @@
 {
   "published": true,
-  "featured": true,
+  "featured": false,
   "slug": "storyboard",
-  "order": 2,
+  "order": 4,
   "title": "قاموس الموشن: الستوري بورد",
   "client": "حسابي على السوشال",
   "ratio": 1.3333,

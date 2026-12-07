@@ -1,6 +1,6 @@
 {
   "published": true,
-  "order": 2,
+  "order": 6,
   "slug": "ulama",
   "title": "لباس علماء حضرموت",
   "titleEn": "The Attire of Hadhramaut Scholars",
@@ -80,5 +80,5 @@
     "/media/ulama/frames/f_66.jpg",
     "/media/ulama/frames/f_74.jpg"
   ],
-  "featured": true
+  "featured": false
 }

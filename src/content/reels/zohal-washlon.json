@@ -1,8 +1,8 @@
 {
   "published": true,
-  "featured": false,
+  "featured": true,
   "slug": "zohal-washlon",
-  "order": 6,
+  "order": 1,
   "title": "وش لون صوّرنا «الزين كله»؟",
   "client": "زحل للإنتاج",
   "ratio": 0.5625,

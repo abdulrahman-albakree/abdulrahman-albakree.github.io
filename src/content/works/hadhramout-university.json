@@ -1,6 +1,6 @@
 {
   "published": true,
-  "order": 7,
+  "order": 9,
   "slug": "hadhramout-university",
   "title": "هوية جامعة حضرموت",
   "titleEn": "Hadhramout University Identity",
@@ -64,5 +64,5 @@
     }
   ],
   "frames": [],
-  "featured": true
+  "featured": false
 }

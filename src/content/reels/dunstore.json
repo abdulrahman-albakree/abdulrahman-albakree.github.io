@@ -1,5 +1,5 @@
 {
-  "published": true,
+  "published": false,
   "featured": false,
   "slug": "dunstore",
   "order": 4,
@@ -10,5 +10,6 @@
   "video": "/media/reels/dunstore.mp4",
   "clip": "/media/reels/dunstore-clip.mp4",
   "poster": "/media/reels/dunstore.jpg",
-  "about": "ريل عمودي يشرح خطوات فتح متجر على دن ستور: تصوير مع شاشات متحركة للخطوات."
+  "about": "ريل عمودي يشرح خطوات فتح متجر على دن ستور: تصوير مع شاشات متحركة للخطوات.",
+  "excludedReason": "ريل ترويج لمتجري الشخصي، أضعف من باقي الريلز وما يعرض شغل لعميل."
 }

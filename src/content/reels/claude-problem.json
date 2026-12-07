@@ -1,5 +1,5 @@
 {
-  "published": true,
+  "published": false,
   "featured": false,
   "slug": "claude-problem",
   "order": 5,
@@ -10,5 +10,6 @@
   "video": "/media/reels/claude-problem.mp4",
   "clip": "/media/reels/claude-problem-clip.mp4",
   "poster": "/media/reels/claude-problem.jpg",
-  "about": "ريل عمودي: مشكلة وحل بلقطات شاشة، ترجمة متزامنة مع الكلام، ومونتاج سريع."
+  "about": "ريل عمودي: مشكلة وحل بلقطات شاشة، ترجمة متزامنة مع الكلام، ومونتاج سريع.",
+  "excludedReason": "موضوع محلي يمني (حجب Claude والـVPN)، ما يهم العميل الخليجي."
 }

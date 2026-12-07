@@ -1,5 +1,5 @@
 {
-  "published": true,
+  "published": false,
   "featured": false,
   "order": 11,
   "slug": "shabwa-expo",
@@ -69,5 +69,6 @@
     "/media/shabwa-expo/frames/f_8.jpg",
     "/media/shabwa-expo/frames/f_9.jpg",
     "/media/shabwa-expo/frames/f_10.jpg"
-  ]
+  ],
+  "excludedReason": "إعلان فعالية محلية بسيط (خريطة وكلمات)، أضعف من باقي الإعلانات وما يهم العميل الخليجي."
 }

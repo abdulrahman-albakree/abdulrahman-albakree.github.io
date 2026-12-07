@@ -1,5 +1,5 @@
 {
-  "published": true,
+  "published": false,
   "slug": "aidaroos-time",
   "order": 5,
   "kind": "static",
@@ -41,5 +41,6 @@
       "poster": "/media/posts/aidaroos-time/08-s.jpg"
     }
   ],
-  "featured": false
+  "featured": false,
+  "excludedReason": "نفس قالب «حتى يغيروا» مليان نصوص، مستوى متوسط ومحتوى محلي."
 }

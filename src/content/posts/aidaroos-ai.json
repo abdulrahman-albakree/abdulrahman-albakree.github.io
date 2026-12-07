@@ -1,5 +1,5 @@
 {
-  "published": true,
+  "published": false,
   "slug": "aidaroos-ai",
   "order": 3,
   "kind": "static",
@@ -33,5 +33,6 @@
       "poster": "/media/posts/aidaroos-ai/06-s.jpg"
     }
   ],
-  "featured": true
+  "featured": false,
+  "excludedReason": "قالب ورقي مليان نصوص، مستوى متوسط ومحتوى محلي. ما يعرض مهارتك قدام عميل خليجي."
 }
