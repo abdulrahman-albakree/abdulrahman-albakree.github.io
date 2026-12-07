@@ -1,5 +1,5 @@
 {
-  "published": false,
+  "published": true,
   "featured": false,
   "order": 11,
   "slug": "shabwa-expo",
@@ -69,6 +69,5 @@
     "/media/shabwa-expo/frames/f_8.jpg",
     "/media/shabwa-expo/frames/f_9.jpg",
     "/media/shabwa-expo/frames/f_10.jpg"
-  ],
-  "excludedReason": "بصرياً بسيط: خلفية بيضاء وخريطة وكلمات صغيرة، الحركة والتصميم أضعف بوضوح من باقي الإعلانات."
+  ]
 }

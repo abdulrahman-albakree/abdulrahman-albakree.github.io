@@ -1,5 +1,5 @@
 {
-  "published": true,
+  "published": false,
   "featured": false,
   "order": 8,
   "slug": "hadhramout-bank",
@@ -70,5 +70,6 @@
     "/media/hadhramout-bank/frames/f_8.jpg",
     "/media/hadhramout-bank/frames/f_9.jpg",
     "/media/hadhramout-bank/frames/f_10.jpg"
-  ]
+  ],
+  "excludedReason": "عبدالرحمن طلب إخفاءه: انستبدل بعدين بفيديو متجر سهلة."
 }
