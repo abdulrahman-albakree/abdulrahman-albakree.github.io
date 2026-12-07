@@ -91,7 +91,9 @@ export const reels = Object.entries(reelFiles)
 const pick = (arr, n) => { const f = arr.filter((x) => x.featured); return (f.length ? f : arr).slice(0, n); };
 export const clientWorks = works.filter((w) => !w.personal);
 export const personalWorks = works.filter((w) => w.personal);
-export const homeWorks = pick(clientWorks.filter((w) => w.slug !== 'sign'), 4);
+// home order: "homeOrder" (dashboard field) first, then the normal order
+const byHome = (a, b) => (Number(a.homeOrder) || 99) - (Number(b.homeOrder) || 99) || a.order - b.order;
+export const homeWorks = pick(clientWorks.filter((w) => w.slug !== 'sign'), 4).sort(byHome);
 export const homeCarousels = pick(carousels, 3);
 export const homePosts = pick(posts, 3);
 export const homeReels = pick(reels, 3);
