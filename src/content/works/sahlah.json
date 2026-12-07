@@ -1,5 +1,5 @@
 {
-  "published": true,
+  "published": false,
   "order": 7,
   "slug": "sahlah",
   "title": "سهلة",
@@ -51,5 +51,6 @@
     }
   ],
   "frames": [],
-  "featured": false
+  "featured": false,
+  "excludedReason": "نفس قالب إعلان بنك حضرموت تقريباً (شات ذكاء اصطناعي ثم واجهات تطير). خليت نسخة البنك لأنها لعميل حقيقي، وتقدر ترجّع هذا من اللوحة."
 }

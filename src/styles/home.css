@@ -366,3 +366,68 @@
   .page-list .deck { flex: none; max-width: 420px; width: 100%; margin-inline: auto; }
 }
 .reel:not(.reel--wide) { width: 100%; max-width: 330px; justify-self: center; }
+
+/* ===== spacing pass (Dec 2026): nothing sits on top of anything else, every block gets room ===== */
+/* work cards: the frame sits below the type pill instead of under it */
+.pc-media { padding: 62px 22px 26px; }
+.pc-frame--v { height: 100%; }
+.pc-frame--n { height: 100%; }
+.pc-frame--h { width: 92%; }
+.pc-type { top: 16px; left: 16px; }
+.pc-body { padding: 24px 26px 28px; gap: 8px; }
+.pc-en { margin-top: 2px; }
+.pc-meta { margin-top: 10px; }
+.pc-go { padding-top: 22px; }
+.showcase { gap: 56px 40px; }
+@media (min-width: 1240px) { .showcase { gap: 48px 34px; } .pc-media { aspect-ratio: 1 / 1.12; } }
+@media (max-width: 1100px) { .showcase { gap: 44px 30px; } }
+@media (max-width: 700px) { .showcase { gap: 40px; } .pc-media { padding: 58px 18px 22px; } }
+
+/* decks: title and client never touch, cover and caption get air */
+.deck { gap: 32px; }
+.deck-body { gap: 8px; padding-inline: 10px; }
+.deck-title { line-height: 1.5; }
+.deck-client { line-height: 1.5; }
+.deck-row { gap: 64px 40px; }
+.page-list .deck-row { gap: 76px 44px; }
+
+/* section rhythm */
+.decks { padding-top: 60px; padding-bottom: 130px; }
+.decks-head { margin-bottom: 60px; gap: 18px; }
+.work-head { margin-bottom: 70px; }
+.see-all { margin-top: 64px; }
+.page-head { padding-top: 90px; padding-bottom: 70px; gap: 20px; }
+
+/* featured window: the sticker sits above the window bar, not on it */
+.featured { padding-top: 84px; }
+.featured .sticker { top: 10px; }
+.featured .star { top: 0; }
+.featured-more { margin-top: 56px; }
+.cross { margin-top: 40px; }
+
+/* hero: no line collides with the next one */
+.hero-title { line-height: 1.24; }
+.smiley { margin-bottom: .18em; }
+.trust { margin-top: 70px; }
+
+@media (max-width: 700px) {
+  .hero { padding-top: 140px; }
+  .badge { top: 18px; }
+  .doodle--star { top: 44px !important; }
+  .hero-title { font-size: clamp(28px, 8.4vw, 40px); line-height: 1.38; }
+  .hero-sub { margin-top: 30px; }
+  .hero-cta { margin-top: 38px; gap: 18px; }
+  .trust { margin-top: 56px; }
+  .cross { margin-top: 30px; }
+  .featured { padding-top: 70px; }
+  .featured .sticker { top: 6px; }
+  .decks { padding-top: 40px; padding-bottom: 100px; }
+  .decks-head { margin-bottom: 40px; }
+  .work-head { margin-bottom: 48px; }
+  .deck-row, .deck-row--motion { gap: 26px; padding-bottom: 34px; }
+  .page-list .deck-row, .page-list .deck-row--motion { gap: 60px; }
+  .page-head { padding-top: 56px; padding-bottom: 44px; }
+  .see-all { margin-top: 48px; }
+}
+@media (max-width: 700px) { .ae-bar .live { display: none; } }
+@media (max-width: 420px) { .hero-title .hero-pill { display: none; } }

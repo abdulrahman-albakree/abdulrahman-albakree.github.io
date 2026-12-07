@@ -1,0 +1,74 @@
+{
+  "published": true,
+  "featured": false,
+  "order": 12,
+  "slug": "claude-yemen",
+  "title": "حملة «كلود لليمن»",
+  "titleEn": "Claude for Yemen Campaign",
+  "type": "حملة",
+  "tag": "حملة",
+  "client": "مبادرة شخصية",
+  "clientFull": "مبادرة شخصية مستقلة (ليست من Anthropic)",
+  "year": "٢٠٢٦",
+  "duration": "٣٠ ثانية",
+  "tools": "After Effects · Premiere",
+  "orientation": "h",
+  "orientationLabel": "أفقي ١٦:٩",
+  "ratio": 1.7778,
+  "vimeo": "",
+  "video": "/media/claude-yemen/full.mp4",
+  "behance": "",
+  "about": "فيديو لحملة أطلقتها مع شباب يمنيين نطالب فيها بفتح Claude في اليمن: خريطة الدول المدعومة، وإيميل جاهز يرسله كل واحد، وعدّاد الطلبات يكبر. مبادرة مستقلة وما هي تابعة لـ Anthropic.",
+  "aboutEn": "A video for an independent campaign asking for Claude to be available in Yemen. Not affiliated with Anthropic.",
+  "filters": [
+    "ui",
+    "ads"
+  ],
+  "skills": [
+    "UI Animation",
+    "Kinetic Typography",
+    "Campaign"
+  ],
+  "ticker": [
+    "أنا من اليمن",
+    "شارك صوتك",
+    "كل واحد يرسل",
+    "افتحوا كلود"
+  ],
+  "color": "#E8603C",
+  "ink": "#151312",
+  "thumb": "/media/thumbs/claude-yemen.jpg",
+  "clip": "/media/claude-yemen/c1.mp4",
+  "clipPoster": "/media/claude-yemen/posters/c1.jpg",
+  "slides": [],
+  "gallery": [
+    {
+      "video": "/media/claude-yemen/c1.mp4",
+      "poster": "/media/claude-yemen/posters/c1.jpg"
+    },
+    {
+      "video": "/media/claude-yemen/c2.mp4",
+      "poster": "/media/claude-yemen/posters/c2.jpg"
+    },
+    {
+      "video": "/media/claude-yemen/c3.mp4",
+      "poster": "/media/claude-yemen/posters/c3.jpg"
+    },
+    {
+      "video": "/media/claude-yemen/c4.mp4",
+      "poster": "/media/claude-yemen/posters/c4.jpg"
+    }
+  ],
+  "frames": [
+    "/media/claude-yemen/frames/f_1.jpg",
+    "/media/claude-yemen/frames/f_2.jpg",
+    "/media/claude-yemen/frames/f_3.jpg",
+    "/media/claude-yemen/frames/f_4.jpg",
+    "/media/claude-yemen/frames/f_5.jpg",
+    "/media/claude-yemen/frames/f_6.jpg",
+    "/media/claude-yemen/frames/f_7.jpg",
+    "/media/claude-yemen/frames/f_8.jpg",
+    "/media/claude-yemen/frames/f_9.jpg",
+    "/media/claude-yemen/frames/f_10.jpg"
+  ]
+}

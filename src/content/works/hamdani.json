@@ -1,0 +1,75 @@
+{
+  "published": true,
+  "featured": false,
+  "order": 5,
+  "slug": "hamdani",
+  "title": "رحلتك التعليمية تبدأ من هنا",
+  "titleEn": "Al-Hamdani Study Abroad",
+  "type": "إعلان",
+  "tag": "إعلان",
+  "client": "الهمداني",
+  "clientFull": "الهمداني للخدمات التعليمية والمنح الدراسية",
+  "year": "٢٠٢٦",
+  "duration": "١:٤٠ دقيقة",
+  "tools": "After Effects · Premiere",
+  "orientation": "v",
+  "orientationLabel": "عمودي ٩:١٦",
+  "ratio": 0.5625,
+  "vimeo": "",
+  "video": "/media/hamdani/full.mp4",
+  "behance": "",
+  "about": "إعلان عمودي لخدمات القبول الجامعي والمنح: ملف الطالب، الميزانية والطموح، الأوراق المطلوبة والجواز، لين ما يوصل القبول جاهز. بطاقات وأيقونات تتحرك على تعليق صوتي ومؤثرات.",
+  "aboutEn": "A vertical ad for a study-abroad and scholarship service: cards, icons and type moving with the voice-over and sound design.",
+  "filters": [
+    "ads",
+    "reels"
+  ],
+  "skills": [
+    "Motion Graphics",
+    "Kinetic Typography",
+    "Iconography",
+    "Sound Design"
+  ],
+  "ticker": [
+    "قبول جامعي",
+    "منح دراسية",
+    "ملف الطالب",
+    "رحلتك التعليمية"
+  ],
+  "color": "#2E3A8C",
+  "ink": "#151312",
+  "thumb": "/media/thumbs/hamdani.jpg",
+  "clip": "/media/hamdani/c1.mp4",
+  "clipPoster": "/media/hamdani/posters/c1.jpg",
+  "slides": [],
+  "gallery": [
+    {
+      "video": "/media/hamdani/c1.mp4",
+      "poster": "/media/hamdani/posters/c1.jpg"
+    },
+    {
+      "video": "/media/hamdani/c2.mp4",
+      "poster": "/media/hamdani/posters/c2.jpg"
+    },
+    {
+      "video": "/media/hamdani/c3.mp4",
+      "poster": "/media/hamdani/posters/c3.jpg"
+    },
+    {
+      "video": "/media/hamdani/c4.mp4",
+      "poster": "/media/hamdani/posters/c4.jpg"
+    }
+  ],
+  "frames": [
+    "/media/hamdani/frames/f_1.jpg",
+    "/media/hamdani/frames/f_2.jpg",
+    "/media/hamdani/frames/f_3.jpg",
+    "/media/hamdani/frames/f_4.jpg",
+    "/media/hamdani/frames/f_5.jpg",
+    "/media/hamdani/frames/f_6.jpg",
+    "/media/hamdani/frames/f_7.jpg",
+    "/media/hamdani/frames/f_8.jpg",
+    "/media/hamdani/frames/f_9.jpg",
+    "/media/hamdani/frames/f_10.jpg"
+  ]
+}

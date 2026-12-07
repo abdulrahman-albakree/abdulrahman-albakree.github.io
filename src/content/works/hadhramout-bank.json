@@ -1,0 +1,74 @@
+{
+  "published": true,
+  "featured": false,
+  "order": 9,
+  "slug": "hadhramout-bank",
+  "title": "تطبيق بنك حضرموت",
+  "titleEn": "Bank of Hadhramout App",
+  "type": "تحريك واجهات",
+  "tag": "تحريك واجهات",
+  "client": "بنك حضرموت",
+  "clientFull": "بنك حضرموت",
+  "year": "٢٠٢٦",
+  "duration": "٢١ ثانية",
+  "tools": "After Effects · Premiere",
+  "orientation": "h",
+  "orientationLabel": "أفقي ١٦:٩",
+  "ratio": 1.7778,
+  "vimeo": "",
+  "video": "/media/hadhramout-bank/full.mp4",
+  "behance": "",
+  "about": "إعلان قصير يبدأ بسؤال في شات ذكاء اصطناعي «ايش أفضل بنك يمني؟» والجواب يفتح على واجهات التطبيق: الرصيد والبطاقات والتحويلات تطير في مساحة ثلاثية الأبعاد.",
+  "aboutEn": "A short ad that opens as an AI chat question and answers with the bank's app screens floating in 3D space.",
+  "filters": [
+    "ui",
+    "ads"
+  ],
+  "skills": [
+    "UI Animation",
+    "3D Layers",
+    "Motion Graphics"
+  ],
+  "ticker": [
+    "ايش أفضل بنك يمني؟",
+    "بنك حضرموت",
+    "تطبيق سهل",
+    "كل الاحتياجات"
+  ],
+  "color": "#D9C27A",
+  "ink": "#151312",
+  "thumb": "/media/thumbs/hadhramout-bank.jpg",
+  "clip": "/media/hadhramout-bank/c1.mp4",
+  "clipPoster": "/media/hadhramout-bank/posters/c1.jpg",
+  "slides": [],
+  "gallery": [
+    {
+      "video": "/media/hadhramout-bank/c1.mp4",
+      "poster": "/media/hadhramout-bank/posters/c1.jpg"
+    },
+    {
+      "video": "/media/hadhramout-bank/c2.mp4",
+      "poster": "/media/hadhramout-bank/posters/c2.jpg"
+    },
+    {
+      "video": "/media/hadhramout-bank/c3.mp4",
+      "poster": "/media/hadhramout-bank/posters/c3.jpg"
+    },
+    {
+      "video": "/media/hadhramout-bank/c4.mp4",
+      "poster": "/media/hadhramout-bank/posters/c4.jpg"
+    }
+  ],
+  "frames": [
+    "/media/hadhramout-bank/frames/f_1.jpg",
+    "/media/hadhramout-bank/frames/f_2.jpg",
+    "/media/hadhramout-bank/frames/f_3.jpg",
+    "/media/hadhramout-bank/frames/f_4.jpg",
+    "/media/hadhramout-bank/frames/f_5.jpg",
+    "/media/hadhramout-bank/frames/f_6.jpg",
+    "/media/hadhramout-bank/frames/f_7.jpg",
+    "/media/hadhramout-bank/frames/f_8.jpg",
+    "/media/hadhramout-bank/frames/f_9.jpg",
+    "/media/hadhramout-bank/frames/f_10.jpg"
+  ]
+}

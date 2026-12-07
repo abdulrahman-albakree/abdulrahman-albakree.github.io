@@ -1,0 +1,75 @@
+{
+  "published": true,
+  "featured": false,
+  "order": 6,
+  "slug": "infinity-octopus",
+  "title": "انت مش محتاج توظّف أخطبوط",
+  "titleEn": "Infinity: Don't Hire an Octopus",
+  "type": "إعلان",
+  "tag": "إعلان",
+  "client": "إنفينيتي",
+  "clientFull": "إنفينيتي للتسويق الإلكتروني",
+  "year": "٢٠٢٦",
+  "duration": "١:٠١ دقيقة",
+  "tools": "After Effects · Premiere",
+  "orientation": "v",
+  "orientationLabel": "عمودي ٩:١٦",
+  "ratio": 0.5625,
+  "vimeo": "",
+  "video": "/media/infinity-octopus/full.mp4",
+  "behance": "",
+  "about": "إعلان لوكالة إنفينيتي بأسلوب الكولاج والورق الممزّق: إعلان وظيفة يطلب شخص واحد يسوي كل شيء، وبعدها الحل: فريق متكامل يخدمك بدل «الأخطبوط».",
+  "aboutEn": "A paper-collage ad for Infinity e-marketing: one job post asking a single person to do everything, then the agency as the answer.",
+  "filters": [
+    "ads",
+    "reels"
+  ],
+  "skills": [
+    "Motion Graphics",
+    "Collage Animation",
+    "Kinetic Typography",
+    "Sound Design"
+  ],
+  "ticker": [
+    "وظيفة شاغرة",
+    "مسوّق إلكتروني",
+    "خيار أفضل",
+    "كلّمنا"
+  ],
+  "color": "#1FA2C8",
+  "ink": "#151312",
+  "thumb": "/media/thumbs/infinity-octopus.jpg",
+  "clip": "/media/infinity-octopus/c1.mp4",
+  "clipPoster": "/media/infinity-octopus/posters/c1.jpg",
+  "slides": [],
+  "gallery": [
+    {
+      "video": "/media/infinity-octopus/c1.mp4",
+      "poster": "/media/infinity-octopus/posters/c1.jpg"
+    },
+    {
+      "video": "/media/infinity-octopus/c2.mp4",
+      "poster": "/media/infinity-octopus/posters/c2.jpg"
+    },
+    {
+      "video": "/media/infinity-octopus/c3.mp4",
+      "poster": "/media/infinity-octopus/posters/c3.jpg"
+    },
+    {
+      "video": "/media/infinity-octopus/c4.mp4",
+      "poster": "/media/infinity-octopus/posters/c4.jpg"
+    }
+  ],
+  "frames": [
+    "/media/infinity-octopus/frames/f_1.jpg",
+    "/media/infinity-octopus/frames/f_2.jpg",
+    "/media/infinity-octopus/frames/f_3.jpg",
+    "/media/infinity-octopus/frames/f_4.jpg",
+    "/media/infinity-octopus/frames/f_5.jpg",
+    "/media/infinity-octopus/frames/f_6.jpg",
+    "/media/infinity-octopus/frames/f_7.jpg",
+    "/media/infinity-octopus/frames/f_8.jpg",
+    "/media/infinity-octopus/frames/f_9.jpg",
+    "/media/infinity-octopus/frames/f_10.jpg"
+  ]
+}
