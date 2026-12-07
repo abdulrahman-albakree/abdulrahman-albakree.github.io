@@ -332,6 +332,5 @@
 .about-hi { grid-column: 1 / -1; margin-bottom: 40px; }
 .about .photo { width: 100%; max-width: 430px; justify-self: center; }
 @media (max-width: 760px) { .about { grid-template-columns: 1fr; gap: 50px; } }
-/* every cover the same shape so titles line up; the viewer still shows each slide whole */
-.deck-cover { aspect-ratio: .8; }
-.deck-cover img, .deck-cover video { object-position: top; }
+/* covers keep their real shape (never cropped); cards sit on one baseline so the titles still line up */
+.deck-row { align-items: end; }
