@@ -450,3 +450,6 @@
 .cform input:focus-visible, .cform textarea:focus-visible { outline: 4px solid var(--yellow); outline-offset: 2px; }
 @media (max-width: 700px) { .cform .field label { font-size: 20px; } .ae-foot .pill { font-size: 14px; } }
 .photo-box, .deck-cover, .pc-frame, .vfacade, .g-item, .slide-media { background-color: #E2DACB; }
+
+/* About: photo on the left (he faces into the page), text on the right; mobile keeps photo on top */
+@media (min-width: 761px) { .about .photo { order: 2; } .about .about-txt { order: 1; } }
