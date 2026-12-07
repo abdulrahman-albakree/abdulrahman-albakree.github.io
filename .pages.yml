@@ -32,6 +32,10 @@ content:
         description: الرئيسية تعرض أهم ٤ أعمال بس. البقية تظهر في صفحة «الأعمال».
         type: boolean
         default: false
+      - name: homeOrder
+        label: ترتيبه في الرئيسية
+        description: لو العمل يظهر في الرئيسية — ١ يطلع أول. فاضي = حسب الترتيب العادي.
+        type: number
       - name: excludedReason
         label: سبب الإخفاء (ملاحظة لك)
         description: لو أخفيت العمل، اكتب ليش. ما يطلع في الموقع.

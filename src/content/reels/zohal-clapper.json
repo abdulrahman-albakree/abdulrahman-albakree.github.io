@@ -1,8 +1,8 @@
 {
   "published": true,
-  "featured": false,
+  "featured": true,
   "slug": "zohal-clapper",
-  "order": 6,
+  "order": 2,
   "title": "ليش الكلاكيت؟",
   "client": "زحل للإنتاج",
   "ratio": 1.4093,
