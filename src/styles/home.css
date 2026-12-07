@@ -433,3 +433,20 @@
 @media (max-width: 420px) { .hero-title .hero-pill { display: none; } }
 /* a home row with only two sets stays centred instead of leaving an empty third column */
 @media (min-width: 701px) { .deck-row:has(> .deck:nth-child(2):last-child) { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 720px; margin-inline: auto; } }
+
+/* works page: personal projects sit apart, after the client work */
+.personal { padding-top: 40px; }
+.personal-head { display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center; margin-bottom: 50px; padding-top: 60px; border-top: 4px dashed rgba(21,19,18,.25); }
+.personal-head h2 { font-size: clamp(38px, 4.6vw, 64px); line-height: 1.15; }
+.personal-head p { max-width: 48ch; font-size: 18px; line-height: 1.8; color: #3B3633; }
+.pc[hidden], [data-group][hidden] { display: none; }
+
+/* ===== polish dec-2026: featured footer, form fields, image placeholders ===== */
+.ae-foot { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; padding: 16px 20px; background: #1E1B19; border-top: 5px solid var(--ink); }
+.ae-foot .pill { font-size: 16px; background: var(--card); }
+.cform .field { display: flex; flex-direction: column; gap: 10px; }
+.cform .field label { font-size: 24px; }
+.cform input::placeholder, .cform textarea::placeholder { color: #8A8178; opacity: 1; }
+.cform input:focus-visible, .cform textarea:focus-visible { outline: 4px solid var(--yellow); outline-offset: 2px; }
+@media (max-width: 700px) { .cform .field label { font-size: 20px; } .ae-foot .pill { font-size: 14px; } }
+.photo-box, .deck-cover, .pc-frame, .vfacade, .g-item, .slide-media { background-color: #E2DACB; }

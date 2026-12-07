@@ -13,7 +13,7 @@ const tilt = ['-1.5deg', '1.2deg', '-.8deg', '1.6deg'][i % 4];
     <span class="deck-cover">
       {isVideo(cover.src)
         ? <Clip src={cover.src} poster={cover.poster} />
-        : <img src={cover.poster || cover.src} alt="" loading="lazy" decoding="async" />}
+        : <img src={cover.poster || cover.src} alt={`غلاف ${p.title}`} loading="lazy" decoding="async" />}
       <span class="deck-count d7">{p.slides.length} شرائح</span>
     </span>
   </button>

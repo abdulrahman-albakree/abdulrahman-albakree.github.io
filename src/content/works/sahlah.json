@@ -1,6 +1,6 @@
 {
   "published": true,
-  "order": 8,
+  "order": 20,
   "slug": "sahlah",
   "title": "سهلة",
   "titleEn": "Sahlah Ad",
@@ -37,19 +37,36 @@
   "color": "#151312",
   "ink": "#F4F0E6",
   "thumb": "/media/thumbs/sahlah.jpg",
-  "clip": "/media/sahlah/cards.mp4",
-  "clipPoster": "/media/sahlah/posters/cards.jpg",
+  "clip": "/media/sahlah/g1.mp4",
+  "clipPoster": "/media/sahlah/posters/g1.jpg",
   "slides": [],
   "gallery": [
     {
-      "video": "/media/sahlah/chat.mp4",
-      "poster": "/media/sahlah/posters/chat.jpg"
+      "video": "/media/sahlah/g1.mp4",
+      "poster": "/media/sahlah/posters/g1.jpg"
     },
     {
-      "video": "/media/sahlah/cards.mp4",
-      "poster": "/media/sahlah/posters/cards.jpg"
+      "video": "/media/sahlah/g2.mp4",
+      "poster": "/media/sahlah/posters/g2.jpg"
+    },
+    {
+      "video": "/media/sahlah/g3.mp4",
+      "poster": "/media/sahlah/posters/g3.jpg"
     }
   ],
-  "frames": [],
-  "featured": false
+  "frames": [
+    "/media/sahlah/frames/f_1.webp",
+    "/media/sahlah/frames/f_2.webp",
+    "/media/sahlah/frames/f_3.webp",
+    "/media/sahlah/frames/f_4.webp",
+    "/media/sahlah/frames/f_5.webp",
+    "/media/sahlah/frames/f_6.webp",
+    "/media/sahlah/frames/f_7.webp",
+    "/media/sahlah/frames/f_8.webp"
+  ],
+  "featured": false,
+  "personal": true,
+  "challenge": "إعلان قصير لمتجري يعرّف بالاشتراكات بدون ما يثقل على المشاهد.",
+  "idea": "الفكرة تبدأ بمحادثة، وبعدها بطاقات اشتراكات ثلاثية الأبعاد بتدرّجات ناعمة.",
+  "role": "الفكرة والتصميم والتحريك."
 }

@@ -1,6 +1,6 @@
 {
   "published": true,
-  "order": 6,
+  "order": 22,
   "slug": "ulama",
   "title": "لباس علماء حضرموت",
   "titleEn": "The Attire of Hadhramaut Scholars",
@@ -69,16 +69,20 @@
     }
   ],
   "frames": [
-    "/media/ulama/frames/f_3.jpg",
-    "/media/ulama/frames/f_10.jpg",
-    "/media/ulama/frames/f_18.jpg",
-    "/media/ulama/frames/f_26.jpg",
-    "/media/ulama/frames/f_34.jpg",
-    "/media/ulama/frames/f_42.jpg",
-    "/media/ulama/frames/f_50.jpg",
-    "/media/ulama/frames/f_58.jpg",
-    "/media/ulama/frames/f_66.jpg",
-    "/media/ulama/frames/f_74.jpg"
+    "/media/ulama/frames/f_3.webp",
+    "/media/ulama/frames/f_10.webp",
+    "/media/ulama/frames/f_18.webp",
+    "/media/ulama/frames/f_26.webp",
+    "/media/ulama/frames/f_34.webp",
+    "/media/ulama/frames/f_42.webp",
+    "/media/ulama/frames/f_50.webp",
+    "/media/ulama/frames/f_58.webp",
+    "/media/ulama/frames/f_66.webp",
+    "/media/ulama/frames/f_74.webp"
   ],
-  "featured": false
+  "featured": false,
+  "personal": true,
+  "challenge": "تعريف بلباس علماء حضرموت بأسلوب يحترم الموضوع ويكون مريح للعين.",
+  "idea": "نعرض اللباس قطعة قطعة على خلفيات فاتحة بنقوش تراثية، والكاميرا تتنقّل بين اللوحات.",
+  "role": "الفكرة والتصميم والتحريك وحركة الكاميرا."
 }

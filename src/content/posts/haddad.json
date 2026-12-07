@@ -9,32 +9,32 @@
   "about": "سلسلة منشورات لمؤسسة الحداد للطاقة المتجددة، منها إعلان بطارية Dyness PowerBrick.",
   "slides": [
     {
-      "src": "/media/posts/haddad/01.jpg",
-      "poster": "/media/posts/haddad/01-s.jpg"
+      "src": "/media/posts/haddad/01.webp",
+      "poster": "/media/posts/haddad/01-s.webp"
     },
     {
-      "src": "/media/posts/haddad/02.jpg",
-      "poster": "/media/posts/haddad/02-s.jpg"
+      "src": "/media/posts/haddad/02.webp",
+      "poster": "/media/posts/haddad/02-s.webp"
     },
     {
-      "src": "/media/posts/haddad/03.jpg",
-      "poster": "/media/posts/haddad/03-s.jpg"
+      "src": "/media/posts/haddad/03.webp",
+      "poster": "/media/posts/haddad/03-s.webp"
     },
     {
-      "src": "/media/posts/haddad/04.jpg",
-      "poster": "/media/posts/haddad/04-s.jpg"
+      "src": "/media/posts/haddad/04.webp",
+      "poster": "/media/posts/haddad/04-s.webp"
     },
     {
-      "src": "/media/posts/haddad/05.jpg",
-      "poster": "/media/posts/haddad/05-s.jpg"
+      "src": "/media/posts/haddad/05.webp",
+      "poster": "/media/posts/haddad/05-s.webp"
     },
     {
-      "src": "/media/posts/haddad/06.jpg",
-      "poster": "/media/posts/haddad/06-s.jpg"
+      "src": "/media/posts/haddad/06.webp",
+      "poster": "/media/posts/haddad/06-s.webp"
     },
     {
-      "src": "/media/posts/haddad/07.jpg",
-      "poster": "/media/posts/haddad/07-s.jpg"
+      "src": "/media/posts/haddad/07.webp",
+      "poster": "/media/posts/haddad/07-s.webp"
     }
   ],
   "featured": true

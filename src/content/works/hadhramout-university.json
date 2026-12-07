@@ -38,31 +38,40 @@
   "color": "#3A2CC8",
   "ink": "#F4F0E6",
   "thumb": "/media/thumbs/hu.jpg",
-  "clip": "/media/hu/mark.mp4",
-  "clipPoster": "/media/hu/posters/mark.jpg",
+  "clip": "/media/hu/g2.mp4",
+  "clipPoster": "/media/hu/posters/g2.jpg",
   "slides": [],
   "gallery": [
     {
-      "video": "/media/hu/mark.mp4",
-      "poster": "/media/hu/posters/mark.jpg"
+      "video": "/media/hu/g1.mp4",
+      "poster": "/media/hu/posters/g1.jpg"
     },
     {
-      "video": "/media/hu/colors.mp4",
-      "poster": "/media/hu/posters/colors.jpg"
+      "video": "/media/hu/g2.mp4",
+      "poster": "/media/hu/posters/g2.jpg"
     },
     {
-      "video": "/media/hu/cards.mp4",
-      "poster": "/media/hu/posters/cards.jpg"
+      "video": "/media/hu/g3.mp4",
+      "poster": "/media/hu/posters/g3.jpg"
     },
     {
-      "video": "/media/hu/signage.mp4",
-      "poster": "/media/hu/posters/signage.jpg"
-    },
-    {
-      "video": "/media/hu/logo.mp4",
-      "poster": "/media/hu/posters/logo.jpg"
+      "video": "/media/hu/g4.mp4",
+      "poster": "/media/hu/posters/g4.jpg"
     }
   ],
-  "frames": [],
-  "featured": false
+  "frames": [
+    "/media/hu/frames/f_1.webp",
+    "/media/hu/frames/f_2.webp",
+    "/media/hu/frames/f_3.webp",
+    "/media/hu/frames/f_4.webp",
+    "/media/hu/frames/f_5.webp",
+    "/media/hu/frames/f_6.webp",
+    "/media/hu/frames/f_7.webp",
+    "/media/hu/frames/f_8.webp"
+  ],
+  "featured": false,
+  "personal": false,
+  "challenge": "عرض هوية جامعة كاملة بشكل يوضح منطقها، مو مجرد صور ثابتة.",
+  "idea": "الشعار ينبني من خطوطه، وبعدها الألوان والبطاقات واللافتات وتطبيقات الهوية، ونختم بالشعار.",
+  "role": "تحريك الهوية وعرضها من البداية للنهاية."
 }

@@ -11,19 +11,19 @@
   "slides": [
     {
       "src": "/media/posts/my-move/01.mp4",
-      "poster": "/media/posts/my-move/01.jpg"
+      "poster": "/media/posts/my-move/01.webp"
     },
     {
       "src": "/media/posts/my-move/02.mp4",
-      "poster": "/media/posts/my-move/02.jpg"
+      "poster": "/media/posts/my-move/02.webp"
     },
     {
       "src": "/media/posts/my-move/03.mp4",
-      "poster": "/media/posts/my-move/03.jpg"
+      "poster": "/media/posts/my-move/03.webp"
     },
     {
       "src": "/media/posts/my-move/04.mp4",
-      "poster": "/media/posts/my-move/04.jpg"
+      "poster": "/media/posts/my-move/04.webp"
     }
   ]
 }

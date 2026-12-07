@@ -1,6 +1,6 @@
 {
   "published": true,
-  "order": 12,
+  "order": 5,
   "slug": "riyada",
   "title": "تقربك أكثر من المستقبل",
   "titleEn": "Riyada University",
@@ -41,5 +41,9 @@
   "slides": [],
   "gallery": [],
   "frames": [],
-  "featured": false
+  "featured": false,
+  "personal": false,
+  "challenge": "تعريف بجامعة بصورة حديثة تناسب طلاب اليوم.",
+  "idea": "تايبوغرافي عربي متحرك وعناصر ثلاثية الأبعاد بانتقالات ناعمة على ألوان الجامعة.",
+  "role": "التصميم والتحريك والتايبوغرافي."
 }

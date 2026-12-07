@@ -61,15 +61,19 @@
     }
   ],
   "frames": [
-    "/media/wadiea/frames/f_1.jpg",
-    "/media/wadiea/frames/f_2.jpg",
-    "/media/wadiea/frames/f_3.jpg",
-    "/media/wadiea/frames/f_4.jpg",
-    "/media/wadiea/frames/f_5.jpg",
-    "/media/wadiea/frames/f_6.jpg",
-    "/media/wadiea/frames/f_7.jpg",
-    "/media/wadiea/frames/f_8.jpg",
-    "/media/wadiea/frames/f_9.jpg",
-    "/media/wadiea/frames/f_10.jpg"
-  ]
+    "/media/wadiea/frames/f_1.webp",
+    "/media/wadiea/frames/f_2.webp",
+    "/media/wadiea/frames/f_3.webp",
+    "/media/wadiea/frames/f_4.webp",
+    "/media/wadiea/frames/f_5.webp",
+    "/media/wadiea/frames/f_6.webp",
+    "/media/wadiea/frames/f_7.webp",
+    "/media/wadiea/frames/f_8.webp",
+    "/media/wadiea/frames/f_9.webp",
+    "/media/wadiea/frames/f_10.webp"
+  ],
+  "personal": false,
+  "challenge": "رحلة الحاج عبر منفذ الوديعة طويلة ومتعبة، والمطلوب يعرف إن فيه رعاية صحية مجانية ترافقه.",
+  "idea": "رسوم توضيحية تمشي مع الحاج من الانتظار وحرارة الطريق لين العيادات والإسعاف اللي ترافقه لمكة.",
+  "role": "الرسم وتحريك الشخصيات والمشاهد وبناء القصة بصرياً."
 }

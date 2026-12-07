@@ -10,35 +10,35 @@
   "slides": [
     {
       "src": "/media/posts/zohal-ads/01.mp4",
-      "poster": "/media/posts/zohal-ads/01.jpg"
+      "poster": "/media/posts/zohal-ads/01.webp"
     },
     {
       "src": "/media/posts/zohal-ads/02.mp4",
-      "poster": "/media/posts/zohal-ads/02.jpg"
+      "poster": "/media/posts/zohal-ads/02.webp"
     },
     {
       "src": "/media/posts/zohal-ads/03.mp4",
-      "poster": "/media/posts/zohal-ads/03.jpg"
+      "poster": "/media/posts/zohal-ads/03.webp"
     },
     {
       "src": "/media/posts/zohal-ads/04.mp4",
-      "poster": "/media/posts/zohal-ads/04.jpg"
+      "poster": "/media/posts/zohal-ads/04.webp"
     },
     {
       "src": "/media/posts/zohal-ads/05.mp4",
-      "poster": "/media/posts/zohal-ads/05.jpg"
+      "poster": "/media/posts/zohal-ads/05.webp"
     },
     {
       "src": "/media/posts/zohal-ads/06.mp4",
-      "poster": "/media/posts/zohal-ads/06.jpg"
+      "poster": "/media/posts/zohal-ads/06.webp"
     },
     {
       "src": "/media/posts/zohal-ads/07.mp4",
-      "poster": "/media/posts/zohal-ads/07.jpg"
+      "poster": "/media/posts/zohal-ads/07.webp"
     },
     {
       "src": "/media/posts/zohal-ads/08.mp4",
-      "poster": "/media/posts/zohal-ads/08.jpg"
+      "poster": "/media/posts/zohal-ads/08.webp"
     }
   ],
   "featured": true

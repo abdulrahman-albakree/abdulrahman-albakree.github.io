@@ -8,7 +8,7 @@ const wide = r.ratio > 1;
 <article class={`deck reel reveal${wide ? ' reel--wide' : ''}`} style={`--ratio:${r.ratio};--rd:${(i % 4) * 0.08}s`}>
   <button type="button" class="deck-open" data-deck={`reel-${r.id}`} aria-label={`شغّل «${r.title}»`}>
     <span class="deck-cover">
-      {r.clip ? <Clip src={r.clip} poster={r.poster} /> : <img src={r.poster} alt="" loading="lazy" decoding="async" />}
+      {r.clip ? <Clip src={r.clip} poster={r.poster} /> : <img src={r.poster} alt={`غلاف ريل ${r.title}`} loading="lazy" decoding="async" />}
       <span class="reel-play" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg></span>
       {r.duration && <span class="deck-count d7">{r.duration}</span>}
     </span>

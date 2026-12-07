@@ -1,5 +1,5 @@
 {
-  "published": true,
+  "published": false,
   "featured": false,
   "order": 10,
   "slug": "claude-yemen",
@@ -70,5 +70,6 @@
     "/media/claude-yemen/frames/f_8.jpg",
     "/media/claude-yemen/frames/f_9.jpg",
     "/media/claude-yemen/frames/f_10.jpg"
-  ]
+  ],
+  "excludedReason": "مبادرة شخصية مو لعميل، طلب عبدالرحمن إخفاءها عن العملاء."
 }

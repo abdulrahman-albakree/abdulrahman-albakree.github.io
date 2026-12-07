@@ -10,27 +10,27 @@
   "slides": [
     {
       "src": "/media/posts/thunder-sep/01.mp4",
-      "poster": "/media/posts/thunder-sep/01.jpg"
+      "poster": "/media/posts/thunder-sep/01.webp"
     },
     {
       "src": "/media/posts/thunder-sep/02.mp4",
-      "poster": "/media/posts/thunder-sep/02.jpg"
+      "poster": "/media/posts/thunder-sep/02.webp"
     },
     {
       "src": "/media/posts/thunder-sep/03.mp4",
-      "poster": "/media/posts/thunder-sep/03.jpg"
+      "poster": "/media/posts/thunder-sep/03.webp"
     },
     {
       "src": "/media/posts/thunder-sep/04.mp4",
-      "poster": "/media/posts/thunder-sep/04.jpg"
+      "poster": "/media/posts/thunder-sep/04.webp"
     },
     {
       "src": "/media/posts/thunder-sep/05.mp4",
-      "poster": "/media/posts/thunder-sep/05.jpg"
+      "poster": "/media/posts/thunder-sep/05.webp"
     },
     {
       "src": "/media/posts/thunder-sep/06.mp4",
-      "poster": "/media/posts/thunder-sep/06.jpg"
+      "poster": "/media/posts/thunder-sep/06.webp"
     }
   ],
   "featured": true
