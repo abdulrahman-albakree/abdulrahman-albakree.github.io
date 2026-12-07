@@ -1,0 +1,44 @@
+{
+  "published": true,
+  "slug": "zohal-ads",
+  "order": 3,
+  "kind": "motion",
+  "title": "أنواع الإعلانات: وش الفرق؟",
+  "client": "زحل",
+  "ratio": 0.8,
+  "about": "كاروسيل متحرك من ٨ شرائح لمدونة زحل الصوتية: يشرح الفرق بين الإعلان التلفزيوني وإعلان السوشال واستعراض المنتج، بحركة سينمائية لكل شريحة.",
+  "slides": [
+    {
+      "src": "/media/posts/zohal-ads/01.mp4",
+      "poster": "/media/posts/zohal-ads/01.jpg"
+    },
+    {
+      "src": "/media/posts/zohal-ads/02.mp4",
+      "poster": "/media/posts/zohal-ads/02.jpg"
+    },
+    {
+      "src": "/media/posts/zohal-ads/03.mp4",
+      "poster": "/media/posts/zohal-ads/03.jpg"
+    },
+    {
+      "src": "/media/posts/zohal-ads/04.mp4",
+      "poster": "/media/posts/zohal-ads/04.jpg"
+    },
+    {
+      "src": "/media/posts/zohal-ads/05.mp4",
+      "poster": "/media/posts/zohal-ads/05.jpg"
+    },
+    {
+      "src": "/media/posts/zohal-ads/06.mp4",
+      "poster": "/media/posts/zohal-ads/06.jpg"
+    },
+    {
+      "src": "/media/posts/zohal-ads/07.mp4",
+      "poster": "/media/posts/zohal-ads/07.jpg"
+    },
+    {
+      "src": "/media/posts/zohal-ads/08.mp4",
+      "poster": "/media/posts/zohal-ads/08.jpg"
+    }
+  ]
+}

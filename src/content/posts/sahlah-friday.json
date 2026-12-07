@@ -1,5 +1,5 @@
 {
-  "published": true,
+  "published": false,
   "slug": "sahlah-friday",
   "order": 6,
   "kind": "static",
@@ -36,5 +36,6 @@
       "src": "/media/posts/sahlah-friday/07.jpg",
       "poster": "/media/posts/sahlah-friday/07-s.jpg"
     }
-  ]
+  ],
+  "excludedReason": "مكرر لسهلة، وعرض موسمي بأسعار تنتهي."
 }

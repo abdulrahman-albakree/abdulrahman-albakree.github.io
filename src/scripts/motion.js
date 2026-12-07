@@ -62,8 +62,12 @@ const io = new IntersectionObserver((entries) => {
     e.target.classList.add('in');
     io.unobserve(e.target);
   });
-}, { threshold: 0.08, rootMargin: '0px 0px -2% 0px' });
+}, { threshold: 0, rootMargin: '0px 0px 12% 0px' });
 document.querySelectorAll('.reveal, .words').forEach((el) => io.observe(el));
+// jumping to a section (#work, #posts…): show its content right away, no blank gap while scrolling there
+const showSection = (id) => { const sec = id && document.getElementById(id); if (sec) sec.querySelectorAll('.reveal, .words').forEach((el) => el.classList.add('in')); };
+document.addEventListener('click', (ev) => { const a = ev.target.closest('a[href^="#"], a[href^="/#"]'); if (a) showSection(a.getAttribute('href').split('#')[1]); });
+showSection(location.hash.slice(1));
 
 /* 4) Videos: load only when near, play only while visible. */
 const vio = new IntersectionObserver((entries) => {

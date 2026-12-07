@@ -1,5 +1,5 @@
 {
-  "published": true,
+  "published": false,
   "slug": "sahlah-ai-book",
   "order": 7,
   "kind": "static",
@@ -36,5 +36,6 @@
       "src": "/media/posts/sahlah-ai-book/07.jpg",
       "poster": "/media/posts/sahlah-ai-book/07-s.jpg"
     }
-  ]
+  ],
+  "excludedReason": "مكرر لسهلة (واحد لكل عميل)."
 }

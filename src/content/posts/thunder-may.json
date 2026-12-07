@@ -1,5 +1,5 @@
 {
-  "published": true,
+  "published": false,
   "slug": "thunder-may",
   "order": 3,
   "kind": "motion",
@@ -32,5 +32,6 @@
       "src": "/media/posts/thunder-may/06.mp4",
       "poster": "/media/posts/thunder-may/06.jpg"
     }
-  ]
+  ],
+  "excludedReason": "مكرر: ثندر ممثلة بكاروسيل «إعلان يعيش معك سنين» (واحد لكل عميل)."
 }
