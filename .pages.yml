@@ -120,6 +120,22 @@ content:
       - name: aboutEn
         label: نبذة عن العمل (إنجليزي)
         type: text
+      - name: challenge
+        label: التحدي
+        description: جملة وحدة عن المشكلة اللي يحلها العمل.
+        type: text
+      - name: idea
+        label: الفكرة
+        type: text
+      - name: role
+        label: دوري
+        description: وش سويت أنت بالضبط في العمل.
+        type: text
+      - name: personal
+        label: مشروع شخصي
+        description: يطلع في قسم «مشاريع شخصية» آخر صفحة الأعمال.
+        type: boolean
+        default: false
       - name: filters
         label: يظهر تحت أي تصنيف
         type: select

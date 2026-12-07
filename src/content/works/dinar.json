@@ -116,20 +116,24 @@
     }
   ],
   "frames": [
-    "/media/dinar/frames/f_3.jpg",
-    "/media/dinar/frames/f_10.jpg",
-    "/media/dinar/frames/f_14.jpg",
-    "/media/dinar/frames/f_22.jpg",
-    "/media/dinar/frames/f_30.jpg",
-    "/media/dinar/frames/f_38.jpg",
-    "/media/dinar/frames/f_46.jpg",
-    "/media/dinar/frames/f_54.jpg",
-    "/media/dinar/frames/f_60.jpg",
-    "/media/dinar/frames/f_66.jpg",
-    "/media/dinar/frames/f_74.jpg",
-    "/media/dinar/frames/f_80.jpg",
-    "/media/dinar/frames/f_86.jpg",
-    "/media/dinar/frames/f_95.jpg"
+    "/media/dinar/frames/f_3.webp",
+    "/media/dinar/frames/f_10.webp",
+    "/media/dinar/frames/f_14.webp",
+    "/media/dinar/frames/f_22.webp",
+    "/media/dinar/frames/f_30.webp",
+    "/media/dinar/frames/f_38.webp",
+    "/media/dinar/frames/f_46.webp",
+    "/media/dinar/frames/f_54.webp",
+    "/media/dinar/frames/f_60.webp",
+    "/media/dinar/frames/f_66.webp",
+    "/media/dinar/frames/f_74.webp",
+    "/media/dinar/frames/f_80.webp",
+    "/media/dinar/frames/f_86.webp",
+    "/media/dinar/frames/f_95.webp"
   ],
-  "featured": true
+  "featured": true,
+  "personal": false,
+  "challenge": "شرح مشروع رقمي كامل في أقل من دقيقتين بدون ما يضيع المشاهد.",
+  "idea": "الواجهات نفسها تحكي القصة: شاشات تتحرك وتتركّب، والنص يمشي على إيقاع التعليق الصوتي.",
+  "role": "تصميم المشاهد وتحريك الواجهات والتايبوغرافي وتركيب المؤثرات الصوتية."
 }

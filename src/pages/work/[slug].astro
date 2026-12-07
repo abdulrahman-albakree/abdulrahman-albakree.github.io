@@ -11,7 +11,6 @@ export function getStaticPaths() {
 }
 const { w, next } = Astro.props;
 const isH = w.orientation === 'h';
-const fname = `${(w.titleEn || w.slug).replace(/[^A-Za-z0-9]+/g, '_').replace(/^_|_$/g, '')}_final.mp4`;
 const info = [
   ['العميل', w.client],
   ['المدة', w.duration],
@@ -21,7 +20,7 @@ const info = [
 ].filter(([, v]) => v);
 const arrow = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>';
 ---
-<Base title={`${w.title} · ${w.titleEn} — عبدالرحمن البكري`} description={w.about} image={w.thumb} type="article">
+<Base title={`${w.title} | عبدالرحمن البكري`} description={w.about} image={w.thumb} type="article">
   <Header current="work" />
   <main id="main">
     <!-- TITLE -->
@@ -43,7 +42,7 @@ const arrow = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" strok
     <!-- VIDEO + INTRO -->
     <section class="p-main wrap">
       <div class:list={['p-player t reveal', isH && 'p-player--h']}>
-        <div class="win-bar"><i></i><i></i><i></i><span class="fname" dir="ltr">{fname}</span></div>
+        <div class="win-bar"><i></i><i></i><i></i></div>
         <div class="screen">
           {w.vimeo
             ? <Vimeo id={w.vimeo} thumb={w.thumb} title={w.title} ratio={w.ratio} />
@@ -57,8 +56,15 @@ const arrow = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" strok
           <p>{w.about}</p>
           {w.aboutEn && <p class="en-about" dir="ltr" lang="en" style="text-align:left">{w.aboutEn}</p>}
         </div>
+        {w.challenge && (
+          <dl class="story reveal">
+            {[['التحدي', w.challenge, '#FF9FD6'], ['الفكرة', w.idea, '#FFC42E'], ['دوري', w.role, '#6A2BFF']].filter(([, v]) => v).map(([k, v, c]) => (
+              <div class="story-row"><dt class="d7" style={`background:${c};${c === '#6A2BFF' ? 'color:#F4F0E6' : ''}`}>{k}</dt><dd>{v}</dd></div>
+            ))}
+          </dl>
+        )}
         <div class="p-skills reveal">
-          {w.skills.map((s) => <span class="pill d" dir="ltr">{s}</span>)}
+          {w.skills.map((s) => <Fragment><span class="pill d" dir="ltr">{s}</span>{' '}</Fragment>)}
         </div>
         <div class="p-links reveal">
           <a class="btn btn--yellow d" href="/#contact">اطلب عمل مشابه</a>
@@ -70,8 +76,8 @@ const arrow = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" strok
 
     <!-- TICKER -->
     <div class="p-ticker ticker" aria-hidden="true">
-      <div class="ticker-track tickL d" style="--tk:60s">
-        {Array.from({ length: 10 }).map(() => <span>✦ {w.ticker.join(' ✦ ')}</span>)}
+      <div class="ticker-track tickL d" style="--tk:40s">
+        {[0, 1].map(() => <span>{w.ticker.map((t) => <Fragment>✦ {t}{' '}</Fragment>)}</span>)}
       </div>
     </div>
 
@@ -104,9 +110,9 @@ const arrow = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" strok
     {!w.slides && w.frames && (
       <section class="p-sec" style="padding-top:100px">
         <div class="wrap"><h2 class="d p-sec-title words">شريط المشاهد</h2></div>
-        <div class="strip" role="group" aria-label="لقطات من الفيديو">
-          <div class="ticker-track tickL" dir="ltr" style="--tk:44s">
-            {[...w.frames, ...w.frames].map((f, i) => <img src={f} alt="" loading="lazy" decoding="async" width="300" height="534" aria-hidden={i >= w.frames.length ? 'true' : undefined} />)}
+        <div class="strip" role="group" aria-label="لقطات من الفيديو" tabindex="0">
+          <div class="strip-row" dir="ltr">
+            {w.frames.map((f, i) => <img src={f} alt={`مشهد ${i + 1} من ${w.title}`} loading="lazy" decoding="async" width="300" height="534" />)}
           </div>
         </div>
       </section>
@@ -114,7 +120,7 @@ const arrow = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" strok
 
     <!-- CREDITS -->
     <section class="credits reveal">
-      <img class="credit-char" src="/media/character/albakree.svg" alt="" width="900" height="960" loading="lazy" />
+      <img class="credit-char" src="/media/character/albakree.svg" alt="شخصية عبدالرحمن البكري الكرتونية" width="900" height="960" loading="lazy" />
       <div>
         <div class="h">الكريدت</div>
         <div class="d who">تصميم وتحريك: <span dir="ltr">{site.nameEn}</span></div>
@@ -128,7 +134,7 @@ const arrow = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" strok
       <div class="h">العمل التالي</div>
       <a class="lift reveal" href={`/work/${next.slug}/`}>
         <span class="nt"><span class="d">{next.title}</span><span class="cv" dir="ltr" style="text-align:right">{next.titleEn}</span></span>
-        <span class:list={['thumb', next.orientation === 'h' && 'thumb--h']}><img src={next.thumb} alt="" loading="lazy" decoding="async" /></span>
+        <span class:list={['thumb', next.orientation === 'h' && 'thumb--h']}><img src={next.thumb} alt={`غلاف ${next.title}`} loading="lazy" decoding="async" /></span>
         <svg class="arr" width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="#151312" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>
       </a>
     </section>

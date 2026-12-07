@@ -89,14 +89,16 @@ export const reels = Object.entries(reelFiles)
 // Home page shows the highlights only; each section's own page shows everything.
 // Sign is the hero feature on home, so it is left out of the home grid (no repeats).
 const pick = (arr, n) => { const f = arr.filter((x) => x.featured); return (f.length ? f : arr).slice(0, n); };
-export const homeWorks = pick(works.filter((w) => w.slug !== 'sign'), 4);
+export const clientWorks = works.filter((w) => !w.personal);
+export const personalWorks = works.filter((w) => w.personal);
+export const homeWorks = pick(clientWorks.filter((w) => w.slug !== 'sign'), 4);
 export const homeCarousels = pick(carousels, 3);
 export const homePosts = pick(posts, 3);
 export const homeReels = pick(reels, 3);
 
 export const clients = list(clientsData.clients);
 
-export const filters = [
+const allFilters = [
   { id: 'all', label: 'الكل' },
   { id: 'ads', label: 'إعلانات' },
   { id: 'stories', label: 'قصص مشاريع' },
@@ -104,6 +106,8 @@ export const filters = [
   { id: 'logos', label: 'شعارات' },
   { id: 'reels', label: 'ريلز' },
 ];
+// a filter only shows when at least one work sits under it (no empty filters)
+export const filters = allFilters.filter((f) => f.id === 'all' || works.some((w) => w.filters.includes(f.id)));
 
 export const site = {
   name: siteData.name,

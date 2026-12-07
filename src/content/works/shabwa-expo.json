@@ -1,7 +1,7 @@
 {
   "published": true,
   "featured": false,
-  "order": 11,
+  "order": 8,
   "slug": "shabwa-expo",
   "title": "المعرض الاقتصادي في شبوة",
   "titleEn": "Shabwa Economic Expo",
@@ -59,15 +59,19 @@
     }
   ],
   "frames": [
-    "/media/shabwa-expo/frames/f_1.jpg",
-    "/media/shabwa-expo/frames/f_2.jpg",
-    "/media/shabwa-expo/frames/f_3.jpg",
-    "/media/shabwa-expo/frames/f_4.jpg",
-    "/media/shabwa-expo/frames/f_5.jpg",
-    "/media/shabwa-expo/frames/f_6.jpg",
-    "/media/shabwa-expo/frames/f_7.jpg",
-    "/media/shabwa-expo/frames/f_8.jpg",
-    "/media/shabwa-expo/frames/f_9.jpg",
-    "/media/shabwa-expo/frames/f_10.jpg"
-  ]
+    "/media/shabwa-expo/frames/f_1.webp",
+    "/media/shabwa-expo/frames/f_2.webp",
+    "/media/shabwa-expo/frames/f_3.webp",
+    "/media/shabwa-expo/frames/f_4.webp",
+    "/media/shabwa-expo/frames/f_5.webp",
+    "/media/shabwa-expo/frames/f_6.webp",
+    "/media/shabwa-expo/frames/f_7.webp",
+    "/media/shabwa-expo/frames/f_8.webp",
+    "/media/shabwa-expo/frames/f_9.webp",
+    "/media/shabwa-expo/frames/f_10.webp"
+  ],
+  "personal": false,
+  "challenge": "دعوة لمعرض اقتصادي تخاطب أكثر من نوع زائر في ثلاثين ثانية.",
+  "idea": "خريطة تجمع المشاريع في مكان واحد، وكلمة تتبدّل لكل زائر: مدير شركة، صاحب مشروع، مستثمر، ثم التسجيل.",
+  "role": "التصميم والتحريك وتحريك الخريطة والتايبوغرافي."
 }

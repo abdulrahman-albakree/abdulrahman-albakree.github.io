@@ -1,6 +1,6 @@
 {
-  "published": false,
-  "order": 6,
+  "published": true,
+  "order": 10,
   "slug": "smartsoft",
   "title": "Smart soft",
   "titleEn": "Logo Animation",
@@ -33,16 +33,19 @@
   "color": "#FFFDF7",
   "ink": "#151312",
   "thumb": "/media/thumbs/smartsoft.jpg",
-  "clip": "/media/smartsoft/logo.mp4",
-  "clipPoster": "/media/smartsoft/posters/logo.jpg",
+  "clip": "/media/smartsoft/g1.mp4",
+  "clipPoster": "/media/smartsoft/posters/g1.jpg",
   "slides": [],
   "gallery": [
     {
-      "video": "/media/smartsoft/logo.mp4",
-      "poster": "/media/smartsoft/posters/logo.jpg"
+      "video": "/media/smartsoft/g1.mp4",
+      "poster": "/media/smartsoft/posters/g1.jpg"
     }
   ],
   "frames": [],
-  "excludedReason": "تحريك شعار بسيط مدته ٨ ثواني، أضعف من باقي الأعمال ولا يعرض مهاراتك في القصص والواجهات. العميل باقي في قسم العملاء.",
-  "featured": false
+  "featured": false,
+  "personal": false,
+  "challenge": "شعار شركة تقنية يحتاج يقول مجالها في ثوانٍ.",
+  "idea": "حركة سلسة وحديثة تبني الشعار وتعكس طابعه التقني.",
+  "role": "تحريك الشعار."
 }

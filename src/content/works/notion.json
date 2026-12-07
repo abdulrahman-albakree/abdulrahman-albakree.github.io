@@ -1,6 +1,6 @@
 {
   "published": true,
-  "order": 13,
+  "order": 21,
   "slug": "notion",
   "title": "Notion",
   "titleEn": "From Chaos to Organization",
@@ -36,19 +36,40 @@
   "color": "#FF9FD6",
   "ink": "#151312",
   "thumb": "/media/thumbs/notion.jpg",
-  "clip": "/media/notion/order.mp4",
-  "clipPoster": "/media/notion/posters/order.jpg",
+  "clip": "/media/notion/g1.mp4",
+  "clipPoster": "/media/notion/posters/g1.jpg",
   "slides": [],
   "gallery": [
     {
-      "video": "/media/notion/chaos.mp4",
-      "poster": "/media/notion/posters/chaos.jpg"
+      "video": "/media/notion/g1.mp4",
+      "poster": "/media/notion/posters/g1.jpg"
     },
     {
-      "video": "/media/notion/order.mp4",
-      "poster": "/media/notion/posters/order.jpg"
+      "video": "/media/notion/g2.mp4",
+      "poster": "/media/notion/posters/g2.jpg"
+    },
+    {
+      "video": "/media/notion/g3.mp4",
+      "poster": "/media/notion/posters/g3.jpg"
+    },
+    {
+      "video": "/media/notion/g4.mp4",
+      "poster": "/media/notion/posters/g4.jpg"
     }
   ],
-  "frames": [],
-  "featured": false
+  "frames": [
+    "/media/notion/frames/f_1.webp",
+    "/media/notion/frames/f_2.webp",
+    "/media/notion/frames/f_3.webp",
+    "/media/notion/frames/f_4.webp",
+    "/media/notion/frames/f_5.webp",
+    "/media/notion/frames/f_6.webp",
+    "/media/notion/frames/f_7.webp",
+    "/media/notion/frames/f_8.webp"
+  ],
+  "featured": false,
+  "personal": true,
+  "challenge": "أبغى أجرّب كيف الحركة نفسها تشرح فكرة «التنظيم» بدون كلام كثير.",
+  "idea": "مهام مبعثرة تتجمّع بالحركة لين تصير واجهة مرتبة.",
+  "role": "الفكرة والتصميم وتحريك الواجهة."
 }

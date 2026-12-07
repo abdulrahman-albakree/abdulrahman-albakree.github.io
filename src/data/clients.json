@@ -2,31 +2,31 @@
   "clients": [
     {
       "name": "Thunder Production",
-      "logo": "/media/clients/thunder.png",
+      "logo": "/media/clients/thunder.webp",
       "w": 360,
       "h": 100
     },
     {
       "name": "Infinity E-Marketing",
-      "logo": "/media/clients/infinity.png",
+      "logo": "/media/clients/infinity.webp",
       "w": 360,
       "h": 86
     },
     {
       "name": "Zohal Film Production",
-      "logo": "/media/clients/zohal.png",
+      "logo": "/media/clients/zohal.webp",
       "w": 360,
       "h": 163
     },
     {
       "name": "Smart soft",
-      "logo": "/media/clients/smartsoft.png",
+      "logo": "/media/clients/smartsoft.webp",
       "w": 360,
       "h": 111
     },
     {
       "name": "جامعة الريادة",
-      "logo": "/media/clients/riyada.png",
+      "logo": "/media/clients/riyada.webp",
       "w": 186,
       "h": 150
     }

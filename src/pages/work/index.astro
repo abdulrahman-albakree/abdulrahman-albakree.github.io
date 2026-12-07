@@ -3,10 +3,10 @@ import Base from '../../layouts/Base.astro';
 import Header from '../../components/Header.astro';
 import WorkCard from '../../components/WorkCard.astro';
 import PageMore from '../../components/PageMore.astro';
-import { works, filters } from '../../data/works.js';
+import { works, clientWorks, personalWorks, filters } from '../../data/works.js';
 import '../../styles/home.css';
 ---
-<Base title="أعمال الموشن — عبدالرحمن البكري" description="كل أعمال الموشن جرافيك لعبدالرحمن البكري: إعلانات، قصص علامات، هويات متحركة وتحريك واجهات.">
+<Base title="أعمال الموشن | عبدالرحمن البكري" description="كل أعمال الموشن جرافيك لعبدالرحمن البكري: إعلانات، قصص علامات، هويات متحركة وتحريك واجهات.">
   <Header current="work" />
   <main id="main">
     <section class="page-head wrap">
@@ -16,11 +16,22 @@ import '../../styles/home.css';
         {filters.map((f, i) => <button type="button" data-f={f.id} aria-pressed={i === 0 ? 'true' : 'false'}>{f.label}</button>)}
       </div>
     </section>
-    <section class="work wrap page-list" aria-label="كل الأعمال">
+    <section class="work wrap page-list" aria-label="أعمال العملاء" data-group>
       <div class="showcase">
-        {works.map((w, i) => <WorkCard w={w} i={i} />)}
+        {clientWorks.map((w, i) => <WorkCard w={w} i={i} />)}
       </div>
     </section>
+    {personalWorks.length > 0 && (
+      <section class="work wrap page-list personal" aria-labelledby="personal-title" data-group>
+        <div class="personal-head">
+          <h2 id="personal-title" class="d">مشاريع شخصية</h2>
+          <p>أعمال سويتها لنفسي أو لمتجري، أجرّب فيها أفكار وأساليب جديدة.</p>
+        </div>
+        <div class="showcase">
+          {personalWorks.map((w, i) => <WorkCard w={w} i={i} />)}
+        </div>
+      </section>
+    )}
     <PageMore current="work" />
   </main>
 </Base>

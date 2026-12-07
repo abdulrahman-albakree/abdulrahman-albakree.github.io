@@ -61,15 +61,19 @@
     }
   ],
   "frames": [
-    "/media/infinity-octopus/frames/f_1.jpg",
-    "/media/infinity-octopus/frames/f_2.jpg",
-    "/media/infinity-octopus/frames/f_3.jpg",
-    "/media/infinity-octopus/frames/f_4.jpg",
-    "/media/infinity-octopus/frames/f_5.jpg",
-    "/media/infinity-octopus/frames/f_6.jpg",
-    "/media/infinity-octopus/frames/f_7.jpg",
-    "/media/infinity-octopus/frames/f_8.jpg",
-    "/media/infinity-octopus/frames/f_9.jpg",
-    "/media/infinity-octopus/frames/f_10.jpg"
-  ]
+    "/media/infinity-octopus/frames/f_1.webp",
+    "/media/infinity-octopus/frames/f_2.webp",
+    "/media/infinity-octopus/frames/f_3.webp",
+    "/media/infinity-octopus/frames/f_4.webp",
+    "/media/infinity-octopus/frames/f_5.webp",
+    "/media/infinity-octopus/frames/f_6.webp",
+    "/media/infinity-octopus/frames/f_7.webp",
+    "/media/infinity-octopus/frames/f_8.webp",
+    "/media/infinity-octopus/frames/f_9.webp",
+    "/media/infinity-octopus/frames/f_10.webp"
+  ],
+  "personal": false,
+  "challenge": "كيف تقنع صاحب مشروع إنه يحتاج فريق تسويق بدل موظف واحد، بطريقة تضحّكه وما تحاضره.",
+  "idea": "إعلان وظيفة يطلب «أخطبوط» يسوي كل شيء، بأسلوب كولاج وورق ممزّق، وبعدها يطلع الفريق كحل.",
+  "role": "التصميم بأسلوب الكولاج والتحريك والتايبوغرافي والتصميم الصوتي."
 }

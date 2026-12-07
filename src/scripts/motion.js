@@ -111,8 +111,10 @@ if (fbar) {
     const f = b.dataset.f;
     cards.forEach((c) => {
       const on = f === 'all' || c.dataset.tags.split(' ').includes(f);
-      c.classList.toggle('is-dim', !on);
+      c.hidden = !on;
     });
+    // hide a whole section (e.g. personal projects) when none of its works match
+    document.querySelectorAll('[data-group]').forEach((g) => { g.hidden = !g.querySelector('[data-tags]:not([hidden])'); });
   });
 }
 

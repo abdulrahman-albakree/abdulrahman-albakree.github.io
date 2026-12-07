@@ -1,6 +1,6 @@
 {
   "published": true,
-  "order": 4,
+  "order": 6,
   "slug": "mukalla",
   "title": "لحوم المكلا",
   "titleEn": "Mukalla Meat",
@@ -73,14 +73,18 @@
     }
   ],
   "frames": [
-    "/media/mukalla/frames/f_1.5.jpg",
-    "/media/mukalla/frames/f_6.jpg",
-    "/media/mukalla/frames/f_9.jpg",
-    "/media/mukalla/frames/f_17.5.jpg",
-    "/media/mukalla/frames/f_24.5.jpg",
-    "/media/mukalla/frames/f_28.5.jpg",
-    "/media/mukalla/frames/f_38.jpg",
-    "/media/mukalla/frames/f_53.5.jpg"
+    "/media/mukalla/frames/f_1.5.webp",
+    "/media/mukalla/frames/f_6.webp",
+    "/media/mukalla/frames/f_9.webp",
+    "/media/mukalla/frames/f_17.5.webp",
+    "/media/mukalla/frames/f_24.5.webp",
+    "/media/mukalla/frames/f_28.5.webp",
+    "/media/mukalla/frames/f_38.webp",
+    "/media/mukalla/frames/f_53.5.webp"
   ],
-  "featured": true
+  "featured": true,
+  "personal": false,
+  "challenge": "ريل لمحل لحوم لازم يوقف التمرير ويوصل رسالته بسرعة.",
+  "idea": "نخلط التايبوغرافي العربي المتحرك مع واجهة محادثة متحركة ولوحات بصرية مختلفة تربطها انتقالات.",
+  "role": "التصميم والتحريك وتحريك الواجهة والتصميم الصوتي."
 }

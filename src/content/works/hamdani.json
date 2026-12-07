@@ -1,7 +1,7 @@
 {
   "published": true,
   "featured": true,
-  "order": 5,
+  "order": 4,
   "slug": "hamdani",
   "title": "رحلتك التعليمية تبدأ من هنا",
   "titleEn": "Al-Hamdani Study Abroad",
@@ -61,15 +61,19 @@
     }
   ],
   "frames": [
-    "/media/hamdani/frames/f_1.jpg",
-    "/media/hamdani/frames/f_2.jpg",
-    "/media/hamdani/frames/f_3.jpg",
-    "/media/hamdani/frames/f_4.jpg",
-    "/media/hamdani/frames/f_5.jpg",
-    "/media/hamdani/frames/f_6.jpg",
-    "/media/hamdani/frames/f_7.jpg",
-    "/media/hamdani/frames/f_8.jpg",
-    "/media/hamdani/frames/f_9.jpg",
-    "/media/hamdani/frames/f_10.jpg"
-  ]
+    "/media/hamdani/frames/f_1.webp",
+    "/media/hamdani/frames/f_2.webp",
+    "/media/hamdani/frames/f_3.webp",
+    "/media/hamdani/frames/f_4.webp",
+    "/media/hamdani/frames/f_5.webp",
+    "/media/hamdani/frames/f_6.webp",
+    "/media/hamdani/frames/f_7.webp",
+    "/media/hamdani/frames/f_8.webp",
+    "/media/hamdani/frames/f_9.webp",
+    "/media/hamdani/frames/f_10.webp"
+  ],
+  "personal": false,
+  "challenge": "خطوات القبول الجامعي والمنح كثيرة ومتشعبة، والمطلوب توصيلها للطالب ببساطة.",
+  "idea": "نمشي مع الطالب خطوة خطوة: ملفه، ميزانيته، أوراقه وجوازه، لين يوصل القبول، كل خطوة ببطاقة وأيقونة.",
+  "role": "تصميم البطاقات والأيقونات وتحريكها على التعليق الصوتي، مع المؤثرات."
 }

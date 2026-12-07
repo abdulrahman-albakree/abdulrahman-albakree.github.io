@@ -9,32 +9,32 @@
   "about": "كاروسيل من ٧ شرائح يعرض محتوى كتيب مجاني.",
   "slides": [
     {
-      "src": "/media/posts/sahlah-ai-book/01.jpg",
-      "poster": "/media/posts/sahlah-ai-book/01-s.jpg"
+      "src": "/media/posts/sahlah-ai-book/01.webp",
+      "poster": "/media/posts/sahlah-ai-book/01-s.webp"
     },
     {
-      "src": "/media/posts/sahlah-ai-book/02.jpg",
-      "poster": "/media/posts/sahlah-ai-book/02-s.jpg"
+      "src": "/media/posts/sahlah-ai-book/02.webp",
+      "poster": "/media/posts/sahlah-ai-book/02-s.webp"
     },
     {
-      "src": "/media/posts/sahlah-ai-book/03.jpg",
-      "poster": "/media/posts/sahlah-ai-book/03-s.jpg"
+      "src": "/media/posts/sahlah-ai-book/03.webp",
+      "poster": "/media/posts/sahlah-ai-book/03-s.webp"
     },
     {
-      "src": "/media/posts/sahlah-ai-book/04.jpg",
-      "poster": "/media/posts/sahlah-ai-book/04-s.jpg"
+      "src": "/media/posts/sahlah-ai-book/04.webp",
+      "poster": "/media/posts/sahlah-ai-book/04-s.webp"
     },
     {
-      "src": "/media/posts/sahlah-ai-book/05.jpg",
-      "poster": "/media/posts/sahlah-ai-book/05-s.jpg"
+      "src": "/media/posts/sahlah-ai-book/05.webp",
+      "poster": "/media/posts/sahlah-ai-book/05-s.webp"
     },
     {
-      "src": "/media/posts/sahlah-ai-book/06.jpg",
-      "poster": "/media/posts/sahlah-ai-book/06-s.jpg"
+      "src": "/media/posts/sahlah-ai-book/06.webp",
+      "poster": "/media/posts/sahlah-ai-book/06-s.webp"
     },
     {
-      "src": "/media/posts/sahlah-ai-book/07.jpg",
-      "poster": "/media/posts/sahlah-ai-book/07-s.jpg"
+      "src": "/media/posts/sahlah-ai-book/07.webp",
+      "poster": "/media/posts/sahlah-ai-book/07-s.webp"
     }
   ],
   "featured": false
